@@ -1,10 +1,10 @@
 {
  "version": 1,
- "generado": "2026-12-15T04:39:49-06:00",
- "excel": "datos_cr_2026-12-15.xlsx",
+ "generado": "2026-12-21T15:42:13-06:00",
+ "excel": "datos_cr_2026-12-21.xlsx",
  "ventana": {
-  "desde": "2016-12-15",
-  "hasta": "2026-12-15"
+  "desde": "2016-12-21",
+  "hasta": "2026-12-21"
  },
  "pilares": [
   {
@@ -334,8 +334,7 @@
      "eje_y": "millones de colones",
      "tipo": "linea"
     }
-   ],
-   "conservada_desde": "2026-12-07"
+   ]
   },
   {
    "id": "14_SUGEF_actividad",
@@ -375,8 +374,7 @@
      "eje_y": "millones de colones",
      "tipo": "linea"
     }
-   ],
-   "conservada_desde": "2026-12-07"
+   ]
   },
   {
    "id": "15_SUGEF_actividad_USD",
@@ -408,8 +406,7 @@
      "eje_y": "Porcentaje",
      "tipo": "linea"
     }
-   ],
-   "conservada_desde": "2026-12-07"
+   ]
   },
   {
    "id": "16_SUGEF_USD_persona",
@@ -450,8 +447,7 @@
      "eje_y": "millones de colones",
      "tipo": "linea"
     }
-   ],
-   "conservada_desde": "2026-12-07"
+   ]
   },
   {
    "id": "17_SUGEF_no_generadores",
@@ -563,8 +559,7 @@
      "eje_y": "millones de USD",
      "tipo": "linea"
     }
-   ],
-   "conservada_desde": "2026-12-07"
+   ]
   },
   {
    "id": "18_INEC_empleo",
@@ -2253,16 +2248,16 @@
    "unidad": "Colón Costarricense",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-12-15",
-    "valor": 445.11
+    "fecha": "2026-12-21",
+    "valor": 445.81
    },
    "hace_un_anio": {
-    "fecha": "2025-12-15",
-    "valor": 500.49
+    "fecha": "2025-12-21",
+    "valor": 498.05
    },
    "variacion_interanual": {
-    "absoluta": -55.38,
-    "porcentual": -11.0652
+    "absoluta": -52.24,
+    "porcentual": -10.4889
    },
    "minimo_ventana": {
     "fecha": "2026-12-04",
@@ -2393,7 +2388,7 @@
     ["2026-09-30", 458.43],
     ["2026-10-31", 456.04],
     ["2026-11-30", 447.41],
-    ["2026-12-15", 445.11]
+    ["2026-12-21", 445.81]
    ]
   },
   {
@@ -2408,15 +2403,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-21",
     "valor": 2.75
    },
    "hace_un_anio": {
-    "fecha": "2025-12-15",
-    "valor": 3.5
+    "fecha": "2025-12-21",
+    "valor": 3.25
    },
    "variacion_interanual": {
-    "absoluta": -0.75,
+    "absoluta": -0.5,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -2548,7 +2543,7 @@
     ["2026-09-30", 3.0],
     ["2026-10-31", 3.0],
     ["2026-11-30", 2.75],
-    ["2026-12-15", 2.75]
+    ["2026-12-21", 2.75]
    ]
   },
   {
@@ -2563,15 +2558,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-12-15",
-    "valor": 3.54
+    "fecha": "2026-12-21",
+    "valor": 3.53
    },
    "hace_un_anio": {
-    "fecha": "2025-12-15",
+    "fecha": "2025-12-21",
     "valor": 3.77
    },
    "variacion_interanual": {
-    "absoluta": -0.23,
+    "absoluta": -0.24,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -2703,7 +2698,7 @@
     ["2026-09-30", 3.58],
     ["2026-10-31", 3.56],
     ["2026-11-30", 3.56],
-    ["2026-12-15", 3.54]
+    ["2026-12-21", 3.53]
    ]
   },
   {
@@ -3021,23 +3016,23 @@
    "tipo_valor": "nivel",
    "ultimo": {
     "fecha": "2026-11-30",
-    "valor": 25782170.3103
+    "valor": 25856462.2268
    },
    "hace_un_anio": {
     "fecha": "2025-11-30",
     "valor": 25530617.8449
    },
    "variacion_interanual": {
-    "absoluta": 251552.4655,
-    "porcentual": 0.9853
+    "absoluta": 325844.3819,
+    "porcentual": 1.2763
    },
    "minimo_ventana": {
     "fecha": "2016-12-31",
     "valor": 18403519.2061
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 25836795.2439
+    "fecha": "2026-11-30",
+    "valor": 25856462.2268
    },
    "serie": [
     ["2016-12-31", 18403519.2061],
@@ -3155,11 +3150,11 @@
     ["2026-04-30", 25047285.3931],
     ["2026-05-31", 25225430.1712],
     ["2026-06-30", 25332551.5934],
-    ["2026-07-31", 25473455.2951],
-    ["2026-08-31", 25543907.7669],
-    ["2026-09-30", 25510935.7047],
-    ["2026-10-31", 25836795.2439],
-    ["2026-11-30", 25782170.3103]
+    ["2026-07-31", 25363358.3379],
+    ["2026-08-31", 25447430.0087],
+    ["2026-09-30", 25635836.0689],
+    ["2026-10-31", 25853010.2901],
+    ["2026-11-30", 25856462.2268]
    ]
   },
   {
@@ -3175,15 +3170,15 @@
    "tipo_valor": "nivel",
    "ultimo": {
     "fecha": "2026-11-30",
-    "valor": 17919482.633
+    "valor": 17969360.5087
    },
    "hace_un_anio": {
     "fecha": "2025-11-30",
     "valor": 17285669.753
    },
    "variacion_interanual": {
-    "absoluta": 633812.88,
-    "porcentual": 3.6667
+    "absoluta": 683690.7557,
+    "porcentual": 3.9552
    },
    "minimo_ventana": {
     "fecha": "2016-12-31",
@@ -3191,7 +3186,7 @@
    },
    "maximo_ventana": {
     "fecha": "2026-11-30",
-    "valor": 17919482.633
+    "valor": 17969360.5087
    },
    "serie": [
     ["2016-12-31", 10837740.5087],
@@ -3309,11 +3304,11 @@
     ["2026-04-30", 17369185.7049],
     ["2026-05-31", 17432894.7786],
     ["2026-06-30", 17485178.0975],
-    ["2026-07-31", 17666060.9313],
-    ["2026-08-31", 17762167.0073],
-    ["2026-09-30", 17702397.6867],
-    ["2026-10-31", 17870781.8444],
-    ["2026-11-30", 17919482.633]
+    ["2026-07-31", 17542024.3064],
+    ["2026-08-31", 17625234.0316],
+    ["2026-09-30", 17678890.9532],
+    ["2026-10-31", 17880269.2816],
+    ["2026-11-30", 17969360.5087]
    ]
   },
   {
@@ -3329,15 +3324,15 @@
    "tipo_valor": "nivel",
    "ultimo": {
     "fecha": "2026-11-30",
-    "valor": 7862687.6773
+    "valor": 7887101.7181
    },
    "hace_un_anio": {
     "fecha": "2025-11-30",
     "valor": 8244948.0918
    },
    "variacion_interanual": {
-    "absoluta": -382260.4145,
-    "porcentual": -4.6363
+    "absoluta": -357846.3738,
+    "porcentual": -4.3402
    },
    "minimo_ventana": {
     "fecha": "2023-03-31",
@@ -3463,11 +3458,11 @@
     ["2026-04-30", 7678099.6882],
     ["2026-05-31", 7792535.3927],
     ["2026-06-30", 7847373.4959],
-    ["2026-07-31", 7807394.3638],
-    ["2026-08-31", 7781740.7596],
-    ["2026-09-30", 7808538.018],
-    ["2026-10-31", 7966013.3995],
-    ["2026-11-30", 7862687.6773]
+    ["2026-07-31", 7821334.0315],
+    ["2026-08-31", 7822195.9771],
+    ["2026-09-30", 7956945.1157],
+    ["2026-10-31", 7972741.0086],
+    ["2026-11-30", 7887101.7181]
    ]
   },
   {
@@ -4401,15 +4396,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-12-02",
-    "valor": 9.68
+    "fecha": "2026-12-09",
+    "valor": 10.23
    },
    "hace_un_anio": {
-    "fecha": "2025-12-03",
-    "valor": 10.071
+    "fecha": "2025-12-10",
+    "valor": 10.1977
    },
    "variacion_interanual": {
-    "absoluta": -0.391,
+    "absoluta": 0.0323,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -4886,7 +4881,8 @@
     ["2026-11-11", 12.15],
     ["2026-11-18", 9.44],
     ["2026-11-25", 10.88],
-    ["2026-12-02", 9.68]
+    ["2026-12-02", 9.68],
+    ["2026-12-09", 10.23]
    ]
   },
   {
@@ -4901,15 +4897,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-12-02",
-    "valor": 6.68
+    "fecha": "2026-12-09",
+    "valor": 7.15
    },
    "hace_un_anio": {
-    "fecha": "2025-12-03",
-    "valor": 6.9866
+    "fecha": "2025-12-10",
+    "valor": 7.3898
    },
    "variacion_interanual": {
-    "absoluta": -0.3066,
+    "absoluta": -0.2398,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -5386,7 +5382,8 @@
     ["2026-11-11", 6.94],
     ["2026-11-18", 6.96],
     ["2026-11-25", 7.28],
-    ["2026-12-02", 6.68]
+    ["2026-12-02", 6.68],
+    ["2026-12-09", 7.15]
    ]
   },
   {
@@ -5401,15 +5398,15 @@
    "unidad": "",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-12-02",
-    "valor": 3.0
+    "fecha": "2026-12-09",
+    "valor": 3.08
    },
    "hace_un_anio": {
-    "fecha": "2025-12-03",
-    "valor": 3.0844
+    "fecha": "2025-12-10",
+    "valor": 2.8079
    },
    "variacion_interanual": {
-    "absoluta": -0.0844,
+    "absoluta": 0.2721,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -5886,7 +5883,8 @@
     ["2026-11-11", 5.21],
     ["2026-11-18", 2.48],
     ["2026-11-25", 3.6],
-    ["2026-12-02", 3.0]
+    ["2026-12-02", 3.0],
+    ["2026-12-09", 3.08]
    ]
   },
   {
@@ -10260,15 +10258,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2.359
+    "fecha": "2026-11-30",
+    "valor": 2.3863
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2.0909
+    "fecha": "2025-11-30",
+    "valor": 2.0798
    },
    "variacion_interanual": {
-    "absoluta": 0.268,
+    "absoluta": 0.3065,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -10276,8 +10274,8 @@
     "valor": 1.9773
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 2.359
+    "fecha": "2026-11-30",
+    "valor": 2.3863
    },
    "serie": [
     ["2021-12-31", 2.2927],
@@ -10329,7 +10327,7 @@
     ["2025-10-31", 2.0909],
     ["2025-11-30", 2.0798],
     ["2025-12-31", 2.0702],
-    ["2026-01-31", 2.1237],
+    ["2026-01-31", 2.1259],
     ["2026-02-28", 2.1228],
     ["2026-03-31", 2.1319],
     ["2026-04-30", 2.2115],
@@ -10338,10 +10336,9 @@
     ["2026-07-31", 2.2595],
     ["2026-08-31", 2.3191],
     ["2026-09-30", 2.2941],
-    ["2026-10-31", 2.359]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2.359],
+    ["2026-11-30", 2.3863]
+   ]
   },
   {
    "id": "sugef_mora90_mora_mayor_90_dias_colones_pct",
@@ -10355,15 +10352,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2.5411
+    "fecha": "2026-11-30",
+    "valor": 2.5772
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2.1083
+    "fecha": "2025-11-30",
+    "valor": 2.1204
    },
    "variacion_interanual": {
-    "absoluta": 0.4328,
+    "absoluta": 0.4568,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -10371,8 +10368,8 @@
     "valor": 1.8204
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 2.5411
+    "fecha": "2026-11-30",
+    "valor": 2.5772
    },
    "serie": [
     ["2021-12-31", 2.022],
@@ -10424,7 +10421,7 @@
     ["2025-10-31", 2.1083],
     ["2025-11-30", 2.1204],
     ["2025-12-31", 2.1244],
-    ["2026-01-31", 2.1686],
+    ["2026-01-31", 2.1715],
     ["2026-02-28", 2.1759],
     ["2026-03-31", 2.2033],
     ["2026-04-30", 2.3208],
@@ -10433,10 +10430,9 @@
     ["2026-07-31", 2.4345],
     ["2026-08-31", 2.4809],
     ["2026-09-30", 2.4729],
-    ["2026-10-31", 2.5411]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2.5411],
+    ["2026-11-30", 2.5772]
+   ]
   },
   {
    "id": "sugef_mora90_mora_mayor_90_dias_dolares_pct",
@@ -10450,15 +10446,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 1.931
+    "fecha": "2026-11-30",
+    "valor": 1.9334
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2.0497
+    "fecha": "2025-11-30",
+    "valor": 1.9866
    },
    "variacion_interanual": {
-    "absoluta": -0.1187,
+    "absoluta": -0.0532,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -10528,10 +10524,9 @@
     ["2026-07-31", 1.845],
     ["2026-08-31", 1.9345],
     ["2026-09-30", 1.8753],
-    ["2026-10-31", 1.931]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 1.931],
+    ["2026-11-30", 1.9334]
+   ]
   },
   {
    "id": "sugef_mora90_mora_mayor_90_dias_total_sin_sbd_pct",
@@ -10545,15 +10540,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2.393
+    "fecha": "2026-11-30",
+    "valor": 2.4165
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2.1176
+    "fecha": "2025-11-30",
+    "valor": 2.108
    },
    "variacion_interanual": {
-    "absoluta": 0.2755,
+    "absoluta": 0.3085,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -10561,8 +10556,8 @@
     "valor": 1.9998
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 2.393
+    "fecha": "2026-11-30",
+    "valor": 2.4165
    },
    "serie": [
     ["2021-12-31", 2.3254],
@@ -10614,7 +10609,7 @@
     ["2025-10-31", 2.1176],
     ["2025-11-30", 2.108],
     ["2025-12-31", 2.098],
-    ["2026-01-31", 2.152],
+    ["2026-01-31", 2.1541],
     ["2026-02-28", 2.1511],
     ["2026-03-31", 2.1597],
     ["2026-04-30", 2.2428],
@@ -10623,10 +10618,9 @@
     ["2026-07-31", 2.2868],
     ["2026-08-31", 2.3497],
     ["2026-09-30", 2.3245],
-    ["2026-10-31", 2.393]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2.393],
+    ["2026-11-30", 2.4165]
+   ]
   },
   {
    "id": "sugef_mora90_mora_mayor_90_dias_colones_sin_sbd_pct",
@@ -10640,15 +10634,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2.5593
+    "fecha": "2026-11-30",
+    "valor": 2.5933
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2.1148
+    "fecha": "2025-11-30",
+    "valor": 2.1308
    },
    "variacion_interanual": {
-    "absoluta": 0.4445,
+    "absoluta": 0.4625,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -10656,8 +10650,8 @@
     "valor": 1.8293
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 2.5593
+    "fecha": "2026-11-30",
+    "valor": 2.5933
    },
    "serie": [
     ["2021-12-31", 2.0247],
@@ -10709,7 +10703,7 @@
     ["2025-10-31", 2.1148],
     ["2025-11-30", 2.1308],
     ["2025-12-31", 2.1337],
-    ["2026-01-31", 2.1767],
+    ["2026-01-31", 2.1797],
     ["2026-02-28", 2.1845],
     ["2026-03-31", 2.2118],
     ["2026-04-30", 2.3352],
@@ -10718,10 +10712,9 @@
     ["2026-07-31", 2.4458],
     ["2026-08-31", 2.4955],
     ["2026-09-30", 2.4875],
-    ["2026-10-31", 2.5593]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2.5593],
+    ["2026-11-30", 2.5933]
+   ]
   },
   {
    "id": "sugef_mora90_mora_mayor_90_dias_dolares_sin_sbd_pct",
@@ -10735,15 +10728,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2.0026
+    "fecha": "2026-11-30",
+    "valor": 1.9978
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2.1194
+    "fecha": "2025-11-30",
+    "valor": 2.054
    },
    "variacion_interanual": {
-    "absoluta": -0.1168,
+    "absoluta": -0.0562,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -10813,10 +10806,9 @@
     ["2026-07-31", 1.9106],
     ["2026-08-31", 2.0031],
     ["2026-09-30", 1.943],
-    ["2026-10-31", 2.0026]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2.0026],
+    ["2026-11-30", 1.9978]
+   ]
   },
   {
    "id": "sugef_mora90_cartera_total_millones_de_colones",
@@ -10830,24 +10822,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 27497976.7065
+    "fecha": "2026-11-30",
+    "valor": 27566490.3094
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 27376684.6449
+    "fecha": "2025-11-30",
+    "valor": 27392586.8556
    },
    "variacion_interanual": {
-    "absoluta": 121292.0616,
-    "porcentual": 0.443
+    "absoluta": 173903.4538,
+    "porcentual": 0.6349
    },
    "minimo_ventana": {
     "fecha": "2021-12-31",
     "valor": 24136896.9584
    },
    "maximo_ventana": {
-    "fecha": "2025-12-31",
-    "valor": 27532080.4647
+    "fecha": "2026-11-30",
+    "valor": 27566490.3094
    },
    "serie": [
     ["2021-12-31", 24136896.9584],
@@ -10899,7 +10891,7 @@
     ["2025-10-31", 27376684.6449],
     ["2025-11-30", 27392586.8556],
     ["2025-12-31", 27532080.4647],
-    ["2026-01-31", 27422251.041],
+    ["2026-01-31", 27497536.5548],
     ["2026-02-28", 27026717.654],
     ["2026-03-31", 26971229.803],
     ["2026-04-30", 26872021.4665],
@@ -10908,10 +10900,9 @@
     ["2026-07-31", 27164669.3002],
     ["2026-08-31", 27248237.3343],
     ["2026-09-30", 27413281.0429],
-    ["2026-10-31", 27497976.7065]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 27497976.7065],
+    ["2026-11-30", 27566490.3094]
+   ]
   },
   {
    "id": "sugef_mora90_cartera_colones_millones_de_colones",
@@ -10925,24 +10916,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 19253076.4834
+    "fecha": "2026-11-30",
+    "valor": 19357695.7413
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 18736669.5004
+    "fecha": "2025-11-30",
+    "valor": 18850650.9055
    },
    "variacion_interanual": {
-    "absoluta": 516406.9831,
-    "porcentual": 2.7561
+    "absoluta": 507044.8358,
+    "porcentual": 2.6898
    },
    "minimo_ventana": {
     "fecha": "2021-12-31",
     "valor": 15524516.3491
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 19253076.4834
+    "fecha": "2026-11-30",
+    "valor": 19357695.7413
    },
    "serie": [
     ["2021-12-31", 15524516.3491],
@@ -10994,7 +10985,7 @@
     ["2025-10-31", 18736669.5004],
     ["2025-11-30", 18850650.9055],
     ["2025-12-31", 18864994.3974],
-    ["2026-01-31", 18796335.9916],
+    ["2026-01-31", 18867145.2108],
     ["2026-02-28", 18827001.4133],
     ["2026-03-31", 18874435.5539],
     ["2026-04-30", 18906250.948],
@@ -11003,10 +10994,9 @@
     ["2026-07-31", 19055932.951],
     ["2026-08-31", 19138250.3615],
     ["2026-09-30", 19170208.2288],
-    ["2026-10-31", 19253076.4834]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 19253076.4834],
+    ["2026-11-30", 19357695.7413]
+   ]
   },
   {
    "id": "sugef_mora90_cartera_dolares_millones_de_colones",
@@ -11020,16 +11010,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 8243109.5589
+    "fecha": "2026-11-30",
+    "valor": 8207072.3357
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 8637883.3921
+    "fecha": "2025-11-30",
+    "valor": 8539830.6894
    },
    "variacion_interanual": {
-    "absoluta": -394773.8332,
-    "porcentual": -4.5703
+    "absoluta": -332758.3537,
+    "porcentual": -3.8965
    },
    "minimo_ventana": {
     "fecha": "2023-03-31",
@@ -11089,7 +11079,7 @@
     ["2025-10-31", 8637883.3921],
     ["2025-11-30", 8539830.6894],
     ["2025-12-31", 8664645.229],
-    ["2026-01-31", 8623777.9114],
+    ["2026-01-31", 8628254.206],
     ["2026-02-28", 8197698.8164],
     ["2026-03-31", 8094900.2249],
     ["2026-04-30", 7963887.6147],
@@ -11098,10 +11088,9 @@
     ["2026-07-31", 8106867.6329],
     ["2026-08-31", 8108185.0829],
     ["2026-09-30", 8241286.4953],
-    ["2026-10-31", 8243109.5589]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 8243109.5589],
+    ["2026-11-30", 8207072.3357]
+   ]
   },
   {
    "id": "sugef_mora90_cartera_sbd_15_16_millones_de_colones",
@@ -11115,16 +11104,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 1240149.7979
+    "fecha": "2026-11-30",
+    "valor": 1243938.7802
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 1201662.5519
+    "fecha": "2025-11-30",
+    "valor": 1207582.0227
    },
    "variacion_interanual": {
-    "absoluta": 38487.246,
-    "porcentual": 3.2028
+    "absoluta": 36356.7575,
+    "porcentual": 3.0107
    },
    "minimo_ventana": {
     "fecha": "2021-12-31",
@@ -11193,10 +11182,9 @@
     ["2026-07-31", 1232738.1887],
     ["2026-08-31", 1239098.6247],
     ["2026-09-30", 1244189.5842],
-    ["2026-10-31", 1240149.7979]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 1240149.7979],
+    ["2026-11-30", 1243938.7802]
+   ]
   },
   {
    "id": "sugef_mora90_saldo_mayor_90_dias_total_millones_de_colones",
@@ -11210,24 +11198,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 648666.0998
+    "fecha": "2026-11-30",
+    "valor": 657815.9114
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 572431.8868
+    "fecha": "2025-11-30",
+    "valor": 569718.1923
    },
    "variacion_interanual": {
-    "absoluta": 76234.213,
-    "porcentual": 13.3176
+    "absoluta": 88097.7191,
+    "porcentual": 15.4634
    },
    "minimo_ventana": {
     "fecha": "2023-03-31",
     "valor": 480686.9104
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 648666.0998
+    "fecha": "2026-11-30",
+    "valor": 657815.9114
    },
    "serie": [
     ["2021-12-31", 553385.5728],
@@ -11279,7 +11267,7 @@
     ["2025-10-31", 572431.8868],
     ["2025-11-30", 569718.1923],
     ["2025-12-31", 569975.4274],
-    ["2026-01-31", 582373.7678],
+    ["2026-01-31", 584559.9553],
     ["2026-02-28", 573725.0608],
     ["2026-03-31", 574992.2129],
     ["2026-04-30", 594283.0346],
@@ -11288,10 +11276,9 @@
     ["2026-07-31", 613787.9672],
     ["2026-08-31", 631919.0677],
     ["2026-09-30", 628892.0236],
-    ["2026-10-31", 648666.0998]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 648666.0998],
+    ["2026-11-30", 657815.9114]
+   ]
   },
   {
    "id": "sugef_mora90_saldo_mayor_90_dias_colones_millones_de_colones",
@@ -11305,24 +11292,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 489239.2922
+    "fecha": "2026-11-30",
+    "valor": 498895.5742
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 395028.6578
+    "fecha": "2025-11-30",
+    "valor": 399716.8686
    },
    "variacion_interanual": {
-    "absoluta": 94210.6344,
-    "porcentual": 23.8491
+    "absoluta": 99178.7056,
+    "porcentual": 24.8122
    },
    "minimo_ventana": {
     "fecha": "2022-03-31",
     "valor": 302192.943
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 489239.2922
+    "fecha": "2026-11-30",
+    "valor": 498895.5742
    },
    "serie": [
     ["2021-12-31", 313909.1779],
@@ -11374,7 +11361,7 @@
     ["2025-10-31", 395028.6578],
     ["2025-11-30", 399716.8686],
     ["2025-12-31", 400759.5764],
-    ["2026-01-31", 407614.4778],
+    ["2026-01-31", 409708.4846],
     ["2026-02-28", 409660.601],
     ["2026-03-31", 415860.4705],
     ["2026-04-30", 438777.5149],
@@ -11383,10 +11370,9 @@
     ["2026-07-31", 463911.9196],
     ["2026-08-31", 474791.6304],
     ["2026-09-30", 474065.4176],
-    ["2026-10-31", 489239.2922]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 489239.2922],
+    ["2026-11-30", 498895.5742]
+   ]
   },
   {
    "id": "sugef_mora90_saldo_mayor_90_dias_dolares_millones_de_colones",
@@ -11400,16 +11386,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 159175.4771
+    "fecha": "2026-11-30",
+    "valor": 158674.4447
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 177053.6527
+    "fecha": "2025-11-30",
+    "valor": 169652.2952
    },
    "variacion_interanual": {
-    "absoluta": -17878.1756,
-    "porcentual": -10.0976
+    "absoluta": -10977.8505,
+    "porcentual": -6.4708
    },
    "minimo_ventana": {
     "fecha": "2026-06-30",
@@ -11469,7 +11455,7 @@
     ["2025-10-31", 177053.6527],
     ["2025-11-30", 169652.2952],
     ["2025-12-31", 168865.4505],
-    ["2026-01-31", 174408.172],
+    ["2026-01-31", 174500.3527],
     ["2026-02-28", 163729.869],
     ["2026-03-31", 158798.917],
     ["2026-04-30", 155172.1838],
@@ -11478,10 +11464,9 @@
     ["2026-07-31", 149573.4069],
     ["2026-08-31", 156850.4885],
     ["2026-09-30", 154550.4056],
-    ["2026-10-31", 159175.4771]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 159175.4771],
+    ["2026-11-30", 158674.4447]
+   ]
   },
   {
    "id": "sugef_actividad_total_cartera_millones_de_colones",
@@ -11495,24 +11480,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 27497976.7065
+    "fecha": "2026-11-30",
+    "valor": 27566490.3094
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 27376684.6449
+    "fecha": "2025-11-30",
+    "valor": 27392586.8556
    },
    "variacion_interanual": {
-    "absoluta": 121292.0616,
-    "porcentual": 0.443
+    "absoluta": 173903.4538,
+    "porcentual": 0.6349
    },
    "minimo_ventana": {
     "fecha": "2024-03-31",
     "valor": 25213249.219
    },
    "maximo_ventana": {
-    "fecha": "2025-12-31",
-    "valor": 27532080.4647
+    "fecha": "2026-11-30",
+    "valor": 27566490.3094
    },
    "serie": [
     ["2024-01-31", 25246364.4501],
@@ -11539,7 +11524,7 @@
     ["2025-10-31", 27376684.6449],
     ["2025-11-30", 27392586.8556],
     ["2025-12-31", 27532080.4647],
-    ["2026-01-31", 27422251.041],
+    ["2026-01-31", 27497536.5548],
     ["2026-02-28", 27026717.654],
     ["2026-03-31", 26971229.803],
     ["2026-04-30", 26872021.4665],
@@ -11548,10 +11533,9 @@
     ["2026-07-31", 27164669.3002],
     ["2026-08-31", 27248237.3343],
     ["2026-09-30", 27413281.0429],
-    ["2026-10-31", 27497976.7065]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 27497976.7065],
+    ["2026-11-30", 27566490.3094]
+   ]
   },
   {
    "id": "sugef_actividad_1_consumo",
@@ -11565,24 +11549,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 10220150.3483
+    "fecha": "2026-11-30",
+    "valor": 10237629.8855
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 8365203.9232
+    "fecha": "2025-11-30",
+    "valor": 8444946.2445
    },
    "variacion_interanual": {
-    "absoluta": 1854946.4252,
-    "porcentual": 22.1746
+    "absoluta": 1792683.641,
+    "porcentual": 21.2279
    },
    "minimo_ventana": {
     "fecha": "2024-01-31",
     "valor": 6973955.3633
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 10220150.3483
+    "fecha": "2026-11-30",
+    "valor": 10237629.8855
    },
    "serie": [
     ["2024-01-31", 6973955.3633],
@@ -11609,7 +11593,7 @@
     ["2025-10-31", 8365203.9232],
     ["2025-11-30", 8444946.2445],
     ["2025-12-31", 8463908.8293],
-    ["2026-01-31", 8375580.8694],
+    ["2026-01-31", 8450866.3832],
     ["2026-02-28", 8363645.4539],
     ["2026-03-31", 8364136.2827],
     ["2026-04-30", 8353392.8295],
@@ -11618,10 +11602,9 @@
     ["2026-07-31", 8459511.1123],
     ["2026-08-31", 8494913.7189],
     ["2026-09-30", 8478442.4348],
-    ["2026-10-31", 10220150.3483]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 10220150.3483],
+    ["2026-11-30", 10237629.8855]
+   ]
   },
   {
    "id": "sugef_actividad_a_agricultura_y_ganaderia",
@@ -11635,16 +11618,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 626033.9983
+    "fecha": "2026-11-30",
+    "valor": 638724.7931
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 655519.5434
+    "fecha": "2025-11-30",
+    "valor": 661725.3868
    },
    "variacion_interanual": {
-    "absoluta": -29485.5451,
-    "porcentual": -4.498
+    "absoluta": -23000.5937,
+    "porcentual": -3.4759
    },
    "minimo_ventana": {
     "fecha": "2026-10-31",
@@ -11688,10 +11671,9 @@
     ["2026-07-31", 684666.8512],
     ["2026-08-31", 684294.1088],
     ["2026-09-30", 682833.1561],
-    ["2026-10-31", 626033.9983]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 626033.9983],
+    ["2026-11-30", 638724.7931]
+   ]
   },
   {
    "id": "sugef_actividad_b_minas_y_canteras",
@@ -11705,16 +11687,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 10245.3359
+    "fecha": "2026-11-30",
+    "valor": 9812.2268
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 11793.6837
+    "fecha": "2025-11-30",
+    "valor": 11774.1694
    },
    "variacion_interanual": {
-    "absoluta": -1548.3478,
-    "porcentual": -13.1286
+    "absoluta": -1961.9426,
+    "porcentual": -16.6631
    },
    "minimo_ventana": {
     "fecha": "2024-08-31",
@@ -11758,10 +11740,9 @@
     ["2026-07-31", 11015.5779],
     ["2026-08-31", 11174.3477],
     ["2026-09-30", 11535.437],
-    ["2026-10-31", 10245.3359]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 10245.3359],
+    ["2026-11-30", 9812.2268]
+   ]
   },
   {
    "id": "sugef_actividad_c_industria_manufacturera",
@@ -11775,16 +11756,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 801031.3105
+    "fecha": "2026-11-30",
+    "valor": 831713.4752
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 991559.3356
+    "fecha": "2025-11-30",
+    "valor": 986171.3709
    },
    "variacion_interanual": {
-    "absoluta": -190528.0251,
-    "porcentual": -19.215
+    "absoluta": -154457.8957,
+    "porcentual": -15.6624
    },
    "minimo_ventana": {
     "fecha": "2026-10-31",
@@ -11828,10 +11809,9 @@
     ["2026-07-31", 890637.5706],
     ["2026-08-31", 901888.5223],
     ["2026-09-30", 874005.478],
-    ["2026-10-31", 801031.3105]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 801031.3105],
+    ["2026-11-30", 831713.4752]
+   ]
   },
   {
    "id": "sugef_actividad_d_electricidad_y_gas",
@@ -11845,20 +11825,20 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 523537.3679
+    "fecha": "2026-11-30",
+    "valor": 517079.8879
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 792557.4283
+    "fecha": "2025-11-30",
+    "valor": 789089.1286
    },
    "variacion_interanual": {
-    "absoluta": -269020.0604,
-    "porcentual": -33.9433
+    "absoluta": -272009.2408,
+    "porcentual": -34.4713
    },
    "minimo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 523537.3679
+    "fecha": "2026-11-30",
+    "valor": 517079.8879
    },
    "maximo_ventana": {
     "fecha": "2024-01-31",
@@ -11898,10 +11878,9 @@
     ["2026-07-31", 794850.8985],
     ["2026-08-31", 795307.968],
     ["2026-09-30", 797797.5247],
-    ["2026-10-31", 523537.3679]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 523537.3679],
+    ["2026-11-30", 517079.8879]
+   ]
   },
   {
    "id": "sugef_actividad_e_agua_y_saneamiento",
@@ -11915,20 +11894,20 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 7655.6536
+    "fecha": "2026-11-30",
+    "valor": 7325.0967
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 8693.5689
+    "fecha": "2025-11-30",
+    "valor": 8630.5815
    },
    "variacion_interanual": {
-    "absoluta": -1037.9153,
-    "porcentual": -11.9389
+    "absoluta": -1305.4848,
+    "porcentual": -15.1263
    },
    "minimo_ventana": {
-    "fecha": "2026-06-30",
-    "valor": 7344.2652
+    "fecha": "2026-11-30",
+    "valor": 7325.0967
    },
    "maximo_ventana": {
     "fecha": "2024-08-31",
@@ -11968,10 +11947,9 @@
     ["2026-07-31", 7542.547],
     ["2026-08-31", 8445.3461],
     ["2026-09-30", 8699.2924],
-    ["2026-10-31", 7655.6536]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 7655.6536],
+    ["2026-11-30", 7325.0967]
+   ]
   },
   {
    "id": "sugef_actividad_f_construccion",
@@ -11985,16 +11963,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 892611.1801
+    "fecha": "2026-11-30",
+    "valor": 885788.9663
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 1073089.792
+    "fecha": "2025-11-30",
+    "valor": 1053524.5217
    },
    "variacion_interanual": {
-    "absoluta": -180478.6119,
-    "porcentual": -16.8186
+    "absoluta": -167735.5554,
+    "porcentual": -15.9214
    },
    "minimo_ventana": {
     "fecha": "2024-10-31",
@@ -12038,10 +12016,9 @@
     ["2026-07-31", 995756.1246],
     ["2026-08-31", 996372.062],
     ["2026-09-30", 992145.2073],
-    ["2026-10-31", 892611.1801]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 892611.1801],
+    ["2026-11-30", 885788.9663]
+   ]
   },
   {
    "id": "sugef_actividad_g_comercio",
@@ -12055,16 +12032,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2011441.1366
+    "fecha": "2026-11-30",
+    "valor": 2008977.1888
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2253212.5274
+    "fecha": "2025-11-30",
+    "valor": 2247894.82
    },
    "variacion_interanual": {
-    "absoluta": -241771.3909,
-    "porcentual": -10.7301
+    "absoluta": -238917.6312,
+    "porcentual": -10.6285
    },
    "minimo_ventana": {
     "fecha": "2024-01-31",
@@ -12108,10 +12085,9 @@
     ["2026-07-31", 2145597.2778],
     ["2026-08-31", 2132253.6315],
     ["2026-09-30", 2176898.2099],
-    ["2026-10-31", 2011441.1366]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2011441.1366],
+    ["2026-11-30", 2008977.1888]
+   ]
   },
   {
    "id": "sugef_actividad_h_transporte_y_almacenamiento",
@@ -12125,24 +12101,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 259064.303
+    "fecha": "2026-11-30",
+    "valor": 307978.8257
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 283791.1791
+    "fecha": "2025-11-30",
+    "valor": 283452.7338
    },
    "variacion_interanual": {
-    "absoluta": -24726.8761,
-    "porcentual": -8.7131
+    "absoluta": 24526.0919,
+    "porcentual": 8.6526
    },
    "minimo_ventana": {
     "fecha": "2024-03-31",
     "valor": 209214.7941
    },
    "maximo_ventana": {
-    "fecha": "2025-12-31",
-    "valor": 287104.1662
+    "fecha": "2026-11-30",
+    "valor": 307978.8257
    },
    "serie": [
     ["2024-01-31", 219897.1505],
@@ -12178,10 +12154,9 @@
     ["2026-07-31", 270782.3818],
     ["2026-08-31", 270245.7303],
     ["2026-09-30", 274215.7986],
-    ["2026-10-31", 259064.303]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 259064.303],
+    ["2026-11-30", 307978.8257]
+   ]
   },
   {
    "id": "sugef_actividad_i_alojamiento_y_comida",
@@ -12195,16 +12170,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 384523.3769
+    "fecha": "2026-11-30",
+    "valor": 401663.9004
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 394576.885
+    "fecha": "2025-11-30",
+    "valor": 394991.658
    },
    "variacion_interanual": {
-    "absoluta": -10053.5081,
-    "porcentual": -2.5479
+    "absoluta": 6672.2424,
+    "porcentual": 1.6892
    },
    "minimo_ventana": {
     "fecha": "2024-03-31",
@@ -12248,10 +12223,9 @@
     ["2026-07-31", 380317.2682],
     ["2026-08-31", 381985.7628],
     ["2026-09-30", 386364.7851],
-    ["2026-10-31", 384523.3769]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 384523.3769],
+    ["2026-11-30", 401663.9004]
+   ]
   },
   {
    "id": "sugef_actividad_j_informacion_y_comunicacion",
@@ -12265,20 +12239,20 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 142069.2291
+    "fecha": "2026-11-30",
+    "valor": 132507.1827
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 193086.2839
+    "fecha": "2025-11-30",
+    "valor": 191181.5057
    },
    "variacion_interanual": {
-    "absoluta": -51017.0548,
-    "porcentual": -26.4219
+    "absoluta": -58674.3229,
+    "porcentual": -30.6904
    },
    "minimo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 142069.2291
+    "fecha": "2026-11-30",
+    "valor": 132507.1827
    },
    "maximo_ventana": {
     "fecha": "2024-01-31",
@@ -12318,10 +12292,9 @@
     ["2026-07-31", 199208.9216],
     ["2026-08-31", 199463.3835],
     ["2026-09-30", 173038.2688],
-    ["2026-10-31", 142069.2291]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 142069.2291],
+    ["2026-11-30", 132507.1827]
+   ]
   },
   {
    "id": "sugef_actividad_k_actividades_financieras",
@@ -12335,16 +12308,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 811061.363
+    "fecha": "2026-11-30",
+    "valor": 812310.4983
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 843350.9177
+    "fecha": "2025-11-30",
+    "valor": 840575.5058
    },
    "variacion_interanual": {
-    "absoluta": -32289.5548,
-    "porcentual": -3.8287
+    "absoluta": -28265.0074,
+    "porcentual": -3.3626
    },
    "minimo_ventana": {
     "fecha": "2026-10-31",
@@ -12388,10 +12361,9 @@
     ["2026-07-31", 845394.2768],
     ["2026-08-31", 850701.3223],
     ["2026-09-30", 861478.3906],
-    ["2026-10-31", 811061.363]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 811061.363],
+    ["2026-11-30", 812310.4983]
+   ]
   },
   {
    "id": "sugef_actividad_l_actividades_inmobiliarias",
@@ -12405,16 +12377,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 4907271.9396
+    "fecha": "2026-11-30",
+    "valor": 5006730.7394
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 5453773.2196
+    "fecha": "2025-11-30",
+    "valor": 5448335.7019
    },
    "variacion_interanual": {
-    "absoluta": -546501.28,
-    "porcentual": -10.0206
+    "absoluta": -441604.9625,
+    "porcentual": -8.1053
    },
    "minimo_ventana": {
     "fecha": "2024-06-30",
@@ -12458,10 +12430,9 @@
     ["2026-07-31", 5375339.3506],
     ["2026-08-31", 5402548.9243],
     ["2026-09-30", 5508871.447],
-    ["2026-10-31", 4907271.9396]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 4907271.9396],
+    ["2026-11-30", 5006730.7394]
+   ]
   },
   {
    "id": "sugef_actividad_m_act_profesionales_y_tecnicas",
@@ -12475,24 +12446,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 130906.4692
+    "fecha": "2026-11-30",
+    "valor": 133041.1394
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 96570.7444
+    "fecha": "2025-11-30",
+    "valor": 95642.4652
    },
    "variacion_interanual": {
-    "absoluta": 34335.7248,
-    "porcentual": 35.555
+    "absoluta": 37398.6742,
+    "porcentual": 39.1026
    },
    "minimo_ventana": {
     "fecha": "2024-04-30",
     "valor": 42789.6933
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 130906.4692
+    "fecha": "2026-11-30",
+    "valor": 133041.1394
    },
    "serie": [
     ["2024-01-31", 46434.6685],
@@ -12528,10 +12499,9 @@
     ["2026-07-31", 113363.6966],
     ["2026-08-31", 117401.68],
     ["2026-09-30", 127505.0278],
-    ["2026-10-31", 130906.4692]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 130906.4692],
+    ["2026-11-30", 133041.1394]
+   ]
   },
   {
    "id": "sugef_actividad_n_servicios_administrativos",
@@ -12545,16 +12515,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 730688.4995
+    "fecha": "2026-11-30",
+    "valor": 712351.587
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 678761.8857
+    "fecha": "2025-11-30",
+    "valor": 663528.4079
    },
    "variacion_interanual": {
-    "absoluta": 51926.6137,
-    "porcentual": 7.6502
+    "absoluta": 48823.1791,
+    "porcentual": 7.3581
    },
    "minimo_ventana": {
     "fecha": "2024-01-31",
@@ -12598,10 +12568,9 @@
     ["2026-07-31", 712844.9607],
     ["2026-08-31", 716363.8622],
     ["2026-09-30", 728817.0087],
-    ["2026-10-31", 730688.4995]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 730688.4995],
+    ["2026-11-30", 712351.587]
+   ]
   },
   {
    "id": "sugef_actividad_o_administracion_publica",
@@ -12615,16 +12584,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 434871.7864
+    "fecha": "2026-11-30",
+    "valor": 415267.0784
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 479389.3712
+    "fecha": "2025-11-30",
+    "valor": 480280.264
    },
    "variacion_interanual": {
-    "absoluta": -44517.5848,
-    "porcentual": -9.2863
+    "absoluta": -65013.1856,
+    "porcentual": -13.5365
    },
    "minimo_ventana": {
     "fecha": "2024-03-31",
@@ -12668,10 +12637,9 @@
     ["2026-07-31", 512864.1758],
     ["2026-08-31", 505285.2098],
     ["2026-09-30", 514806.8291],
-    ["2026-10-31", 434871.7864]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 434871.7864],
+    ["2026-11-30", 415267.0784]
+   ]
   },
   {
    "id": "sugef_actividad_p_ensenanza",
@@ -12685,16 +12653,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 46999.3819
+    "fecha": "2026-11-30",
+    "valor": 47833.6349
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 44524.9597
+    "fecha": "2025-11-30",
+    "valor": 44397.1547
    },
    "variacion_interanual": {
-    "absoluta": 2474.4223,
-    "porcentual": 5.5574
+    "absoluta": 3436.4802,
+    "porcentual": 7.7403
    },
    "minimo_ventana": {
     "fecha": "2026-03-31",
@@ -12738,10 +12706,9 @@
     ["2026-07-31", 44987.5098],
     ["2026-08-31", 44519.3606],
     ["2026-09-30", 45698.791],
-    ["2026-10-31", 46999.3819]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 46999.3819],
+    ["2026-11-30", 47833.6349]
+   ]
   },
   {
    "id": "sugef_actividad_q_salud_y_asistencia_social",
@@ -12755,16 +12722,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 116071.8561
+    "fecha": "2026-11-30",
+    "valor": 107446.3932
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 106145.9632
+    "fecha": "2025-11-30",
+    "valor": 106668.7902
    },
    "variacion_interanual": {
-    "absoluta": 9925.8929,
-    "porcentual": 9.3512
+    "absoluta": 777.603,
+    "porcentual": 0.729
    },
    "minimo_ventana": {
     "fecha": "2024-03-31",
@@ -12808,10 +12775,9 @@
     ["2026-07-31", 116943.2777],
     ["2026-08-31", 120261.1154],
     ["2026-09-30", 124499.1714],
-    ["2026-10-31", 116071.8561]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 116071.8561],
+    ["2026-11-30", 107446.3932]
+   ]
   },
   {
    "id": "sugef_actividad_r_arte_y_entretenimiento",
@@ -12825,20 +12791,20 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2038238.3683
+    "fecha": "2026-11-30",
+    "valor": 2008706.5192
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2088176.5802
+    "fecha": "2025-11-30",
+    "valor": 2073561.961
    },
    "variacion_interanual": {
-    "absoluta": -49938.2119,
-    "porcentual": -2.3915
+    "absoluta": -64855.4418,
+    "porcentual": -3.1277
    },
    "minimo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 2038238.3683
+    "fecha": "2026-11-30",
+    "valor": 2008706.5192
    },
    "maximo_ventana": {
     "fecha": "2024-09-30",
@@ -12878,10 +12844,9 @@
     ["2026-07-31", 2073743.3666],
     ["2026-08-31", 2081740.1205],
     ["2026-09-30", 2093570.9476],
-    ["2026-10-31", 2038238.3683]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2038238.3683],
+    ["2026-11-30", 2008706.5192]
+   ]
   },
   {
    "id": "sugef_actividad_s_otros_servicios",
@@ -12895,16 +12860,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 870676.4272
+    "fecha": "2026-11-30",
+    "valor": 813045.1466
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 923587.8551
+    "fecha": "2025-11-30",
+    "valor": 928468.9157
    },
    "variacion_interanual": {
-    "absoluta": -52911.4279,
-    "porcentual": -5.7289
+    "absoluta": -115423.769,
+    "porcentual": -12.4316
    },
    "minimo_ventana": {
     "fecha": "2024-01-31",
@@ -12948,10 +12913,9 @@
     ["2026-07-31", 894169.8023],
     ["2026-08-31", 890326.5567],
     ["2026-09-30", 891097.7571],
-    ["2026-10-31", 870676.4272]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 870676.4272],
+    ["2026-11-30", 813045.1466]
+   ]
   },
   {
    "id": "sugef_actividad_t_hogares_como_empleadores",
@@ -12965,16 +12929,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 1526082.3827
+    "fecha": "2026-11-30",
+    "valor": 1523900.5262
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 1637239.809
+    "fecha": "2025-11-30",
+    "valor": 1635721.366
    },
    "variacion_interanual": {
-    "absoluta": -111157.4263,
-    "porcentual": -6.7893
+    "absoluta": -111820.8398,
+    "porcentual": -6.8362
    },
    "minimo_ventana": {
     "fecha": "2024-03-31",
@@ -13018,10 +12982,9 @@
     ["2026-07-31", 1630528.3782],
     ["2026-08-31", 1637668.6192],
     ["2026-09-30", 1655374.3653],
-    ["2026-10-31", 1526082.3827]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 1526082.3827],
+    ["2026-11-30", 1523900.5262]
+   ]
   },
   {
    "id": "sugef_actividad_u_org_extraterritoriales",
@@ -13035,16 +12998,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2524.3379
+    "fecha": "2026-11-30",
+    "valor": 2399.291
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 756.8522
+    "fecha": "2025-11-30",
+    "valor": 719.4306
    },
    "variacion_interanual": {
-    "absoluta": 1767.4857,
-    "porcentual": 233.5312
+    "absoluta": 1679.8604,
+    "porcentual": 233.4986
    },
    "minimo_ventana": {
     "fecha": "2024-10-31",
@@ -13088,10 +13051,9 @@
     ["2026-07-31", 1877.3976],
     ["2026-08-31", 2226.1746],
     ["2026-09-30", 2238.5084],
-    ["2026-10-31", 2524.3379]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2524.3379],
+    ["2026-11-30", 2399.291]
+   ]
   },
   {
    "id": "sugef_actividad_z_unidades_patrimoniales",
@@ -13105,24 +13067,24 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 4220.6545
+    "fecha": "2026-11-30",
+    "valor": 4256.3269
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 1322.3362
+    "fecha": "2025-11-30",
+    "valor": 1304.772
    },
    "variacion_interanual": {
-    "absoluta": 2898.3182,
-    "porcentual": 219.1816
+    "absoluta": 2951.5549,
+    "porcentual": 226.2123
    },
    "minimo_ventana": {
     "fecha": "2025-12-31",
     "valor": 966.961
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 4220.6545
+    "fecha": "2026-11-30",
+    "valor": 4256.3269
    },
    "serie": [
     ["2024-01-31", 1883.1856],
@@ -13158,10 +13120,9 @@
     ["2026-07-31", 2726.576],
     ["2026-08-31", 2849.8066],
     ["2026-09-30", 3347.2061],
-    ["2026-10-31", 4220.6545]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 4220.6545],
+    ["2026-11-30", 4256.3269]
+   ]
   },
   {
    "id": "sugef_actividad_usd_total_cartera_pct_en_dolares",
@@ -13175,15 +13136,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 29.9771
+    "fecha": "2026-11-30",
+    "valor": 29.7719
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 31.552
+    "fecha": "2025-11-30",
+    "valor": 31.1757
    },
    "variacion_interanual": {
-    "absoluta": -1.5748,
+    "absoluta": -1.4038,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13219,7 +13180,7 @@
     ["2025-10-31", 31.552],
     ["2025-11-30", 31.1757],
     ["2025-12-31", 31.4711],
-    ["2026-01-31", 31.4481],
+    ["2026-01-31", 31.3783],
     ["2026-02-28", 30.3318],
     ["2026-03-31", 30.0131],
     ["2026-04-30", 29.6364],
@@ -13228,10 +13189,9 @@
     ["2026-07-31", 29.8434],
     ["2026-08-31", 29.7567],
     ["2026-09-30", 30.0631],
-    ["2026-10-31", 29.9771]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 29.9771],
+    ["2026-11-30", 29.7719]
+   ]
   },
   {
    "id": "sugef_actividad_usd_1_consumo_pct_en_dolares",
@@ -13245,15 +13205,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 11.3521
+    "fecha": "2026-11-30",
+    "valor": 11.2909
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 13.7713
+    "fecha": "2025-11-30",
+    "valor": 13.6647
    },
    "variacion_interanual": {
-    "absoluta": -2.4192,
+    "absoluta": -2.3739,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13289,7 +13249,7 @@
     ["2025-10-31", 13.7713],
     ["2025-11-30", 13.6647],
     ["2025-12-31", 13.7041],
-    ["2026-01-31", 13.8283],
+    ["2026-01-31", 13.7581],
     ["2026-02-28", 13.0365],
     ["2026-03-31", 12.8071],
     ["2026-04-30", 12.5169],
@@ -13298,10 +13258,9 @@
     ["2026-07-31", 12.2923],
     ["2026-08-31", 12.1451],
     ["2026-09-30", 11.7788],
-    ["2026-10-31", 11.3521]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 11.3521],
+    ["2026-11-30", 11.2909]
+   ]
   },
   {
    "id": "sugef_actividad_usd_a_agricultura_y_ganaderia_pct_en_dolares",
@@ -13315,15 +13274,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 44.0177
+    "fecha": "2026-11-30",
+    "valor": 44.6703
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 37.2201
+    "fecha": "2025-11-30",
+    "valor": 37.4719
    },
    "variacion_interanual": {
-    "absoluta": 6.7976,
+    "absoluta": 7.1984,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13331,8 +13290,8 @@
     "valor": 35.1115
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 44.0177
+    "fecha": "2026-11-30",
+    "valor": 44.6703
    },
    "serie": [
     ["2024-01-31", 37.1756],
@@ -13368,10 +13327,9 @@
     ["2026-07-31", 39.976],
     ["2026-08-31", 39.7734],
     ["2026-09-30", 40.2413],
-    ["2026-10-31", 44.0177]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 44.0177],
+    ["2026-11-30", 44.6703]
+   ]
   },
   {
    "id": "sugef_actividad_usd_b_minas_y_canteras_pct_en_dolares",
@@ -13385,15 +13343,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 69.7245
+    "fecha": "2026-11-30",
+    "valor": 68.2791
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 60.149
+    "fecha": "2025-11-30",
+    "valor": 58.6995
    },
    "variacion_interanual": {
-    "absoluta": 9.5754,
+    "absoluta": 9.5796,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13438,10 +13396,9 @@
     ["2026-07-31", 61.4677],
     ["2026-08-31", 60.1789],
     ["2026-09-30", 63.8893],
-    ["2026-10-31", 69.7245]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 69.7245],
+    ["2026-11-30", 68.2791]
+   ]
   },
   {
    "id": "sugef_actividad_usd_c_industria_manufacturera_pct_en_dolares",
@@ -13455,15 +13412,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 34.9198
+    "fecha": "2026-11-30",
+    "valor": 35.823
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 34.9841
+    "fecha": "2025-11-30",
+    "valor": 34.705
    },
    "variacion_interanual": {
-    "absoluta": -0.0643,
+    "absoluta": 1.1181,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13508,10 +13465,9 @@
     ["2026-07-31", 34.7864],
     ["2026-08-31", 34.268],
     ["2026-09-30", 34.4616],
-    ["2026-10-31", 34.9198]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 34.9198],
+    ["2026-11-30", 35.823]
+   ]
   },
   {
    "id": "sugef_actividad_usd_d_electricidad_y_gas_pct_en_dolares",
@@ -13525,15 +13481,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 23.6137
+    "fecha": "2026-11-30",
+    "valor": 23.1788
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 11.8188
+    "fecha": "2025-11-30",
+    "valor": 12.141
    },
    "variacion_interanual": {
-    "absoluta": 11.7949,
+    "absoluta": 11.0378,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13578,10 +13534,9 @@
     ["2026-07-31", 14.7577],
     ["2026-08-31", 14.9482],
     ["2026-09-30", 15.3217],
-    ["2026-10-31", 23.6137]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 23.6137],
+    ["2026-11-30", 23.1788]
+   ]
   },
   {
    "id": "sugef_actividad_usd_e_agua_y_saneamiento_pct_en_dolares",
@@ -13595,15 +13550,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 72.5421
+    "fecha": "2026-11-30",
+    "valor": 70.9172
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 60.9555
+    "fecha": "2025-11-30",
+    "valor": 60.3083
    },
    "variacion_interanual": {
-    "absoluta": 11.5867,
+    "absoluta": 10.6089,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13648,10 +13603,9 @@
     ["2026-07-31", 62.4064],
     ["2026-08-31", 67.8453],
     ["2026-09-30", 65.0295],
-    ["2026-10-31", 72.5421]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 72.5421],
+    ["2026-11-30", 70.9172]
+   ]
   },
   {
    "id": "sugef_actividad_usd_f_construccion_pct_en_dolares",
@@ -13665,15 +13619,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 70.4882
+    "fecha": "2026-11-30",
+    "valor": 70.2631
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 65.2172
+    "fecha": "2025-11-30",
+    "valor": 64.523
    },
    "variacion_interanual": {
-    "absoluta": 5.271,
+    "absoluta": 5.7401,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13718,10 +13672,9 @@
     ["2026-07-31", 63.6622],
     ["2026-08-31", 63.6035],
     ["2026-09-30", 63.568],
-    ["2026-10-31", 70.4882]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 70.4882],
+    ["2026-11-30", 70.2631]
+   ]
   },
   {
    "id": "sugef_actividad_usd_g_comercio_pct_en_dolares",
@@ -13735,15 +13688,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 42.0816
+    "fecha": "2026-11-30",
+    "valor": 41.4969
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 42.2388
+    "fecha": "2025-11-30",
+    "valor": 42.5328
    },
    "variacion_interanual": {
-    "absoluta": -0.1572,
+    "absoluta": -1.0359,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13788,10 +13741,9 @@
     ["2026-07-31", 40.3573],
     ["2026-08-31", 40.1546],
     ["2026-09-30", 40.0327],
-    ["2026-10-31", 42.0816]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 42.0816],
+    ["2026-11-30", 41.4969]
+   ]
   },
   {
    "id": "sugef_actividad_usd_h_transporte_y_almacenamiento_pct_en_dol",
@@ -13805,15 +13757,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 47.2197
+    "fecha": "2026-11-30",
+    "valor": 39.0048
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 46.681
+    "fecha": "2025-11-30",
+    "valor": 46.677
    },
    "variacion_interanual": {
-    "absoluta": 0.5387,
+    "absoluta": -7.6721,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13858,10 +13810,9 @@
     ["2026-07-31", 45.8563],
     ["2026-08-31", 45.678],
     ["2026-09-30", 45.2625],
-    ["2026-10-31", 47.2197]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 47.2197],
+    ["2026-11-30", 39.0048]
+   ]
   },
   {
    "id": "sugef_actividad_usd_i_alojamiento_y_comida_pct_en_dolares",
@@ -13875,15 +13826,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 73.5924
+    "fecha": "2026-11-30",
+    "valor": 75.9674
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 72.6181
+    "fecha": "2025-11-30",
+    "valor": 72.571
    },
    "variacion_interanual": {
-    "absoluta": 0.9743,
+    "absoluta": 3.3963,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13891,8 +13842,8 @@
     "valor": 70.8995
    },
    "maximo_ventana": {
-    "fecha": "2024-01-31",
-    "valor": 75.6549
+    "fecha": "2026-11-30",
+    "valor": 75.9674
    },
    "serie": [
     ["2024-01-31", 75.6549],
@@ -13928,10 +13879,9 @@
     ["2026-07-31", 71.9316],
     ["2026-08-31", 71.8855],
     ["2026-09-30", 71.9891],
-    ["2026-10-31", 73.5924]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 73.5924],
+    ["2026-11-30", 75.9674]
+   ]
   },
   {
    "id": "sugef_actividad_usd_j_informacion_y_comunicacion_pct_en_dola",
@@ -13945,15 +13895,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 45.2799
+    "fecha": "2026-11-30",
+    "valor": 40.1137
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 31.203
+    "fecha": "2025-11-30",
+    "valor": 30.6325
    },
    "variacion_interanual": {
-    "absoluta": 14.0769,
+    "absoluta": 9.4812,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -13998,10 +13948,9 @@
     ["2026-07-31", 32.2707],
     ["2026-08-31", 32.1941],
     ["2026-09-30", 40.0301],
-    ["2026-10-31", 45.2799]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 45.2799],
+    ["2026-11-30", 40.1137]
+   ]
   },
   {
    "id": "sugef_actividad_usd_k_actividades_financieras_pct_en_dolares",
@@ -14015,15 +13964,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 38.6243
+    "fecha": "2026-11-30",
+    "valor": 37.3544
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 33.2996
+    "fecha": "2025-11-30",
+    "valor": 32.0726
    },
    "variacion_interanual": {
-    "absoluta": 5.3247,
+    "absoluta": 5.2818,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14068,10 +14017,9 @@
     ["2026-07-31", 34.8706],
     ["2026-08-31", 35.2284],
     ["2026-09-30", 36.0355],
-    ["2026-10-31", 38.6243]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 38.6243],
+    ["2026-11-30", 37.3544]
+   ]
   },
   {
    "id": "sugef_actividad_usd_l_actividades_inmobiliarias_pct_en_dolar",
@@ -14085,15 +14033,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 26.2299
+    "fecha": "2026-11-30",
+    "valor": 26.7015
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 26.3558
+    "fecha": "2025-11-30",
+    "valor": 25.9732
    },
    "variacion_interanual": {
-    "absoluta": -0.1259,
+    "absoluta": 0.7283,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14101,8 +14049,8 @@
     "valor": 21.9133
    },
    "maximo_ventana": {
-    "fecha": "2025-07-31",
-    "valor": 26.6039
+    "fecha": "2026-11-30",
+    "valor": 26.7015
    },
    "serie": [
     ["2024-01-31", 22.3344],
@@ -14138,10 +14086,9 @@
     ["2026-07-31", 23.117],
     ["2026-08-31", 23.1166],
     ["2026-09-30", 24.2689],
-    ["2026-10-31", 26.2299]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 26.2299],
+    ["2026-11-30", 26.7015]
+   ]
   },
   {
    "id": "sugef_actividad_usd_m_act_profesionales_y_tecnicas_pct_en_do",
@@ -14155,15 +14102,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 56.3911
+    "fecha": "2026-11-30",
+    "valor": 52.4731
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 68.3902
+    "fecha": "2025-11-30",
+    "valor": 67.773
    },
    "variacion_interanual": {
-    "absoluta": -11.999,
+    "absoluta": -15.2998,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14208,10 +14155,9 @@
     ["2026-07-31", 56.6612],
     ["2026-08-31", 55.2207],
     ["2026-09-30", 55.5653],
-    ["2026-10-31", 56.3911]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 56.3911],
+    ["2026-11-30", 52.4731]
+   ]
   },
   {
    "id": "sugef_actividad_usd_n_servicios_administrativos_pct_en_dolar",
@@ -14225,15 +14171,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 78.1662
+    "fecha": "2026-11-30",
+    "valor": 77.2365
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 79.6772
+    "fecha": "2025-11-30",
+    "valor": 79.1024
    },
    "variacion_interanual": {
-    "absoluta": -1.5111,
+    "absoluta": -1.8659,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14278,10 +14224,9 @@
     ["2026-07-31", 77.303],
     ["2026-08-31", 77.4804],
     ["2026-09-30", 78.0706],
-    ["2026-10-31", 78.1662]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 78.1662],
+    ["2026-11-30", 77.2365]
+   ]
   },
   {
    "id": "sugef_actividad_usd_o_administracion_publica_pct_en_dolares",
@@ -14295,15 +14240,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 13.6307
+    "fecha": "2026-11-30",
+    "valor": 12.9233
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 13.5914
+    "fecha": "2025-11-30",
+    "valor": 12.4426
    },
    "variacion_interanual": {
-    "absoluta": 0.0393,
+    "absoluta": 0.4807,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14348,10 +14293,9 @@
     ["2026-07-31", 16.2755],
     ["2026-08-31", 16.7967],
     ["2026-09-30", 16.6589],
-    ["2026-10-31", 13.6307]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 13.6307],
+    ["2026-11-30", 12.9233]
+   ]
   },
   {
    "id": "sugef_actividad_usd_p_ensenanza_pct_en_dolares",
@@ -14365,15 +14309,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 36.6669
+    "fecha": "2026-11-30",
+    "valor": 33.4551
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 42.1933
+    "fecha": "2025-11-30",
+    "valor": 42.0088
    },
    "variacion_interanual": {
-    "absoluta": -5.5264,
+    "absoluta": -8.5537,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14418,10 +14362,9 @@
     ["2026-07-31", 37.4185],
     ["2026-08-31", 37.0682],
     ["2026-09-30", 37.5762],
-    ["2026-10-31", 36.6669]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 36.6669],
+    ["2026-11-30", 33.4551]
+   ]
   },
   {
    "id": "sugef_actividad_usd_q_salud_y_asistencia_social_pct_en_dolar",
@@ -14435,15 +14378,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 46.2688
+    "fecha": "2026-11-30",
+    "valor": 44.4109
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 44.6397
+    "fecha": "2025-11-30",
+    "valor": 44.4708
    },
    "variacion_interanual": {
-    "absoluta": 1.6291,
+    "absoluta": -0.0599,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14488,10 +14431,9 @@
     ["2026-07-31", 42.3004],
     ["2026-08-31", 40.6774],
     ["2026-09-30", 40.5604],
-    ["2026-10-31", 46.2688]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 46.2688],
+    ["2026-11-30", 44.4109]
+   ]
   },
   {
    "id": "sugef_actividad_usd_r_arte_y_entretenimiento_pct_en_dolares",
@@ -14505,15 +14447,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 56.0854
+    "fecha": "2026-11-30",
+    "valor": 55.687
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 54.1941
+    "fecha": "2025-11-30",
+    "valor": 53.8081
    },
    "variacion_interanual": {
-    "absoluta": 1.8913,
+    "absoluta": 1.8789,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14558,10 +14500,9 @@
     ["2026-07-31", 54.668],
     ["2026-08-31", 54.7772],
     ["2026-09-30", 55.0448],
-    ["2026-10-31", 56.0854]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 56.0854],
+    ["2026-11-30", 55.687]
+   ]
   },
   {
    "id": "sugef_actividad_usd_s_otros_servicios_pct_en_dolares",
@@ -14575,15 +14516,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 33.5098
+    "fecha": "2026-11-30",
+    "valor": 34.6232
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 37.0664
+    "fecha": "2025-11-30",
+    "valor": 36.5595
    },
    "variacion_interanual": {
-    "absoluta": -3.5565,
+    "absoluta": -1.9363,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14628,10 +14569,9 @@
     ["2026-07-31", 34.551],
     ["2026-08-31", 34.43],
     ["2026-09-30", 34.9195],
-    ["2026-10-31", 33.5098]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 33.5098],
+    ["2026-11-30", 34.6232]
+   ]
   },
   {
    "id": "sugef_actividad_usd_t_hogares_como_empleadores_pct_en_dolare",
@@ -14645,15 +14585,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 41.5776
+    "fecha": "2026-11-30",
+    "valor": 40.8901
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 44.3492
+    "fecha": "2025-11-30",
+    "valor": 43.8565
    },
    "variacion_interanual": {
-    "absoluta": -2.7716,
+    "absoluta": -2.9664,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -14698,10 +14638,9 @@
     ["2026-07-31", 39.6754],
     ["2026-08-31", 39.3915],
     ["2026-09-30", 39.4175],
-    ["2026-10-31", 41.5776]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 41.5776],
+    ["2026-11-30", 40.8901]
+   ]
   },
   {
    "id": "sugef_actividad_usd_u_org_extraterritoriales_pct_en_dolares",
@@ -14715,20 +14654,20 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 16.0012
+    "fecha": "2026-11-30",
+    "valor": 8.6531
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 46.0348
+    "fecha": "2025-11-30",
+    "valor": 43.5916
    },
    "variacion_interanual": {
-    "absoluta": -30.0336,
+    "absoluta": -34.9385,
     "porcentual": null
    },
    "minimo_ventana": {
-    "fecha": "2026-07-31",
-    "valor": 14.4643
+    "fecha": "2026-11-30",
+    "valor": 8.6531
    },
    "maximo_ventana": {
     "fecha": "2024-02-29",
@@ -14768,10 +14707,9 @@
     ["2026-07-31", 14.4643],
     ["2026-08-31", 20.7381],
     ["2026-09-30", 18.2137],
-    ["2026-10-31", 16.0012]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 16.0012],
+    ["2026-11-30", 8.6531]
+   ]
   },
   {
    "id": "sugef_actividad_usd_z_unidades_patrimoniales_pct_en_dolares",
@@ -14785,20 +14723,20 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 13.7041
+    "fecha": "2026-11-30",
+    "valor": 13.215
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 94.6708
+    "fecha": "2025-11-30",
+    "valor": 94.5917
    },
    "variacion_interanual": {
-    "absoluta": -80.9667,
+    "absoluta": -81.3767,
     "porcentual": null
    },
    "minimo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 13.7041
+    "fecha": "2026-11-30",
+    "valor": 13.215
    },
    "maximo_ventana": {
     "fecha": "2024-12-31",
@@ -14838,10 +14776,9 @@
     ["2026-07-31", 20.9009],
     ["2026-08-31", 19.8493],
     ["2026-09-30", 16.8664],
-    ["2026-10-31", 13.7041]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 13.7041],
+    ["2026-11-30", 13.215]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_personas_fisicas_millones_de_usd",
@@ -14855,16 +14792,16 @@
    "unidad": "millones de USD",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 6475.7072
+    "fecha": "2026-11-30",
+    "valor": 6500.6999
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 6498.871
+    "fecha": "2025-11-30",
+    "valor": 6551.0571
    },
    "variacion_interanual": {
-    "absoluta": -23.1639,
-    "porcentual": -0.3564
+    "absoluta": -50.3572,
+    "porcentual": -0.7687
    },
    "minimo_ventana": {
     "fecha": "2022-08-31",
@@ -14924,7 +14861,7 @@
     ["2025-10-31", 6498.871],
     ["2025-11-30", 6551.0571],
     ["2025-12-31", 6523.1289],
-    ["2026-01-31", 6512.0514],
+    ["2026-01-31", 6521.0153],
     ["2026-02-28", 6490.2041],
     ["2026-03-31", 6467.7715],
     ["2026-04-30", 6456.9057],
@@ -14933,10 +14870,9 @@
     ["2026-07-31", 6452.6429],
     ["2026-08-31", 6440.6441],
     ["2026-09-30", 6460.7405],
-    ["2026-10-31", 6475.7072]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 6475.7072],
+    ["2026-11-30", 6500.6999]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_personas_juridicas_millones_de_usd",
@@ -14950,24 +14886,24 @@
    "unidad": "millones de USD",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 11599.7019
+    "fecha": "2026-11-30",
+    "valor": 11842.8157
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 10624.8372
+    "fecha": "2025-11-30",
+    "valor": 10652.8162
    },
    "variacion_interanual": {
-    "absoluta": 974.8647,
-    "porcentual": 9.1753
+    "absoluta": 1189.9995,
+    "porcentual": 11.1708
    },
    "minimo_ventana": {
     "fecha": "2022-06-30",
     "valor": 7551.9871
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 11599.7019
+    "fecha": "2026-11-30",
+    "valor": 11842.8157
    },
    "serie": [
     ["2021-12-31", 7568.2271],
@@ -15028,10 +14964,9 @@
     ["2026-07-31", 11386.6046],
     ["2026-08-31", 11460.9854],
     ["2026-09-30", 11516.4567],
-    ["2026-10-31", 11599.7019]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 11599.7019],
+    ["2026-11-30", 11842.8157]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_total_millones_de_usd",
@@ -15045,24 +14980,24 @@
    "unidad": "millones de USD",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 18075.4091
+    "fecha": "2026-11-30",
+    "valor": 18343.5156
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 17123.7083
+    "fecha": "2025-11-30",
+    "valor": 17203.8733
    },
    "variacion_interanual": {
-    "absoluta": 951.7008,
-    "porcentual": 5.5578
+    "absoluta": 1139.6423,
+    "porcentual": 6.6243
    },
    "minimo_ventana": {
     "fecha": "2022-07-31",
     "valor": 13131.2209
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 18075.4091
+    "fecha": "2026-11-30",
+    "valor": 18343.5156
    },
    "serie": [
     ["2021-12-31", 13343.5154],
@@ -15114,7 +15049,7 @@
     ["2025-10-31", 17123.7083],
     ["2025-11-30", 17203.8733],
     ["2025-12-31", 17280.2146],
-    ["2026-01-31", 17269.3152],
+    ["2026-01-31", 17278.279],
     ["2026-02-28", 17285.6064],
     ["2026-03-31", 17302.341],
     ["2026-04-30", 17428.3567],
@@ -15123,10 +15058,9 @@
     ["2026-07-31", 17839.2475],
     ["2026-08-31", 17901.6296],
     ["2026-09-30", 17977.1972],
-    ["2026-10-31", 18075.4091]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 18075.4091],
+    ["2026-11-30", 18343.5156]
+   ]
   },
   {
    "id": "sugef_usd_persona_personas_fisicas_pct_de_la_cartera_en_dola",
@@ -15140,20 +15074,20 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 35.8261
+    "fecha": "2026-11-30",
+    "valor": 35.4387
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 37.9525
+    "fecha": "2025-11-30",
+    "valor": 38.079
    },
    "variacion_interanual": {
-    "absoluta": -2.1264,
+    "absoluta": -2.6403,
     "porcentual": null
    },
    "minimo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 35.8261
+    "fecha": "2026-11-30",
+    "valor": 35.4387
    },
    "maximo_ventana": {
     "fecha": "2021-12-31",
@@ -15209,7 +15143,7 @@
     ["2025-10-31", 37.9525],
     ["2025-11-30", 38.079],
     ["2025-12-31", 37.7491],
-    ["2026-01-31", 37.7088],
+    ["2026-01-31", 37.7411],
     ["2026-02-28", 37.5469],
     ["2026-03-31", 37.3809],
     ["2026-04-30", 37.0483],
@@ -15218,10 +15152,9 @@
     ["2026-07-31", 36.171],
     ["2026-08-31", 35.978],
     ["2026-09-30", 35.9385],
-    ["2026-10-31", 35.8261]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 35.8261],
+    ["2026-11-30", 35.4387]
+   ]
   },
   {
    "id": "sugef_usd_persona_personas_juridicas_pct_de_la_cartera_en_do",
@@ -15235,15 +15168,15 @@
    "unidad": "Porcentaje",
    "tipo_valor": "tasa",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 64.1739
+    "fecha": "2026-11-30",
+    "valor": 64.5613
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 62.0475
+    "fecha": "2025-11-30",
+    "valor": 61.921
    },
    "variacion_interanual": {
-    "absoluta": 2.1264,
+    "absoluta": 2.6403,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -15251,8 +15184,8 @@
     "valor": 56.7184
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 64.1739
+    "fecha": "2026-11-30",
+    "valor": 64.5613
    },
    "serie": [
     ["2021-12-31", 56.7184],
@@ -15304,7 +15237,7 @@
     ["2025-10-31", 62.0475],
     ["2025-11-30", 61.921],
     ["2025-12-31", 62.2509],
-    ["2026-01-31", 62.2912],
+    ["2026-01-31", 62.2589],
     ["2026-02-28", 62.4531],
     ["2026-03-31", 62.6191],
     ["2026-04-30", 62.9517],
@@ -15313,10 +15246,9 @@
     ["2026-07-31", 63.829],
     ["2026-08-31", 64.022],
     ["2026-09-30", 64.0615],
-    ["2026-10-31", 64.1739]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 64.1739],
+    ["2026-11-30", 64.5613]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_personas_fisicas_millones_de_colon",
@@ -15330,20 +15262,20 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 2953181.4952
+    "fecha": "2026-11-30",
+    "valor": 2908478.1564
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 3278290.4944
+    "fecha": "2025-11-30",
+    "valor": 3251879.2481
    },
    "variacion_interanual": {
-    "absoluta": -325108.9992,
-    "porcentual": -9.917
+    "absoluta": -343401.0918,
+    "porcentual": -10.5601
    },
    "minimo_ventana": {
-    "fecha": "2026-08-31",
-    "valor": 2917160.9543
+    "fecha": "2026-11-30",
+    "valor": 2908478.1564
    },
    "maximo_ventana": {
     "fecha": "2022-05-31",
@@ -15399,7 +15331,7 @@
     ["2025-10-31", 3278290.4944],
     ["2025-11-30", 3251879.2481],
     ["2025-12-31", 3270827.3039],
-    ["2026-01-31", 3251923.1212],
+    ["2026-01-31", 3256399.4158],
     ["2026-02-28", 3077979.2782],
     ["2026-03-31", 3025946.913],
     ["2026-04-30", 2950483.0742],
@@ -15408,10 +15340,9 @@
     ["2026-07-31", 2932339.0183],
     ["2026-08-31", 2917160.9543],
     ["2026-09-30", 2961797.2673],
-    ["2026-10-31", 2953181.4952]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 2953181.4952],
+    ["2026-11-30", 2908478.1564]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_personas_juridicas_millones_de_col",
@@ -15425,16 +15356,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 5289928.0637
+    "fecha": "2026-11-30",
+    "valor": 5298594.1794
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 5359592.8977
+    "fecha": "2025-11-30",
+    "valor": 5287951.4413
    },
    "variacion_interanual": {
-    "absoluta": -69664.834,
-    "porcentual": -1.2998
+    "absoluta": 10642.738,
+    "porcentual": 0.2013
    },
    "minimo_ventana": {
     "fecha": "2023-03-31",
@@ -15503,10 +15434,9 @@
     ["2026-07-31", 5174528.6147],
     ["2026-08-31", 5191024.1287],
     ["2026-09-30", 5279489.228],
-    ["2026-10-31", 5289928.0637]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 5289928.0637],
+    ["2026-11-30", 5298594.1794]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_total_millones_de_colones",
@@ -15520,16 +15450,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 8243109.5589
+    "fecha": "2026-11-30",
+    "valor": 8207072.3357
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 8637883.3921
+    "fecha": "2025-11-30",
+    "valor": 8539830.6894
    },
    "variacion_interanual": {
-    "absoluta": -394773.8332,
-    "porcentual": -4.5703
+    "absoluta": -332758.3537,
+    "porcentual": -3.8965
    },
    "minimo_ventana": {
     "fecha": "2023-03-31",
@@ -15589,7 +15519,7 @@
     ["2025-10-31", 8637883.3921],
     ["2025-11-30", 8539830.6894],
     ["2025-12-31", 8664645.229],
-    ["2026-01-31", 8623777.9114],
+    ["2026-01-31", 8628254.206],
     ["2026-02-28", 8197698.8164],
     ["2026-03-31", 8094900.2249],
     ["2026-04-30", 7963887.6147],
@@ -15598,10 +15528,197 @@
     ["2026-07-31", 8106867.6329],
     ["2026-08-31", 8108185.0829],
     ["2026-09-30", 8241286.4953],
-    ["2026-10-31", 8243109.5589]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 8243109.5589],
+    ["2026-11-30", 8207072.3357]
+   ]
+  },
+  {
+   "id": "sugef_usd_persona_dolares_fisica_nacional_millones_de_colone",
+   "hoja": "16_SUGEF_USD_persona",
+   "columna": "Dólares, Física nacional (millones de colones)",
+   "pilar": "credito",
+   "fuente": "SUGEF",
+   "codigo": "ReporteTipoMonedaCarteraPersona (+Hasta2023)",
+   "nombre_fuente": "Reporte tipo de moneda, cartera y persona",
+   "periodicidad": "Mensual",
+   "unidad": "millones de colones",
+   "tipo_valor": "nivel",
+   "ultimo": {
+    "fecha": "2026-11-30",
+    "valor": 2614305.0639
+   },
+   "hace_un_anio": {
+    "fecha": "2025-11-30",
+    "valor": 2919965.2259
+   },
+   "variacion_interanual": {
+    "absoluta": -305660.162,
+    "porcentual": -10.4679
+   },
+   "minimo_ventana": {
+    "fecha": "2026-11-30",
+    "valor": 2614305.0639
+   },
+   "maximo_ventana": {
+    "fecha": "2022-05-31",
+    "valor": 3469783.8495
+   },
+   "serie": [
+    ["2021-12-31", 3342142.0542],
+    ["2022-01-31", 3327305.4854],
+    ["2022-02-28", 3312058.8348],
+    ["2022-03-31", 3392193.2785],
+    ["2022-04-30", 3394365.2523],
+    ["2022-05-31", 3469783.8495],
+    ["2022-06-30", 3454882.6075],
+    ["2022-07-31", 3355865.9723],
+    ["2022-08-31", 3231337.583],
+    ["2022-09-30", 3138312.8499],
+    ["2022-10-31", 3099002.1905],
+    ["2022-11-30", 3016961.753],
+    ["2022-12-31", 2995261.8142],
+    ["2023-01-31", 2773364.8972],
+    ["2023-02-28", 2802101.7845],
+    ["2023-03-31", 2714608.8741],
+    ["2023-04-30", 2751752.7104],
+    ["2023-05-31", 2742525.9657],
+    ["2023-06-30", 2769481.644],
+    ["2023-07-31", 2794797.6337],
+    ["2023-08-31", 2768399.245],
+    ["2023-09-30", 2817399.5353],
+    ["2023-10-31", 2817184.9083],
+    ["2023-11-30", 2842104.8722],
+    ["2023-12-31", 2807895.1525],
+    ["2024-01-31", 2789203.1759],
+    ["2024-02-29", 2773834.4551],
+    ["2024-03-31", 2737690.8903],
+    ["2024-04-30", 2754867.492],
+    ["2024-05-31", 2889512.4988],
+    ["2024-06-30", 2897829.7374],
+    ["2024-07-31", 2904173.8665],
+    ["2024-08-31", 2893364.8892],
+    ["2024-09-30", 2920240.8669],
+    ["2024-10-31", 2886802.4811],
+    ["2024-11-30", 2896197.0166],
+    ["2024-12-31", 2902824.0534],
+    ["2025-01-31", 2899812.7402],
+    ["2025-02-28", 2886558.38],
+    ["2025-03-31", 2867011.3506],
+    ["2025-04-30", 2908721.5533],
+    ["2025-05-31", 2925309.7668],
+    ["2025-06-30", 2923156.2356],
+    ["2025-07-31", 2937954.4076],
+    ["2025-08-31", 2944888.2451],
+    ["2025-09-30", 2943597.4434],
+    ["2025-10-31", 2941870.6981],
+    ["2025-11-30", 2919965.2259],
+    ["2025-12-31", 2935568.755],
+    ["2026-01-31", 2923614.7156],
+    ["2026-02-28", 2763628.4454],
+    ["2026-03-31", 2717647.7613],
+    ["2026-04-30", 2647475.1678],
+    ["2026-05-31", 2666376.4995],
+    ["2026-06-30", 2648964.397],
+    ["2026-07-31", 2634378.0065],
+    ["2026-08-31", 2621713.6198],
+    ["2026-09-30", 2660941.9457],
+    ["2026-10-31", 2651955.7166],
+    ["2026-11-30", 2614305.0639]
+   ]
+  },
+  {
+   "id": "sugef_usd_persona_dolares_extranjero_residente_dimex_millone",
+   "hoja": "16_SUGEF_USD_persona",
+   "columna": "Dólares, Extranjero residente (DIMEX) (millones de colones)",
+   "pilar": "credito",
+   "fuente": "SUGEF",
+   "codigo": "ReporteTipoMonedaCarteraPersona (+Hasta2023)",
+   "nombre_fuente": "Reporte tipo de moneda, cartera y persona",
+   "periodicidad": "Mensual",
+   "unidad": "millones de colones",
+   "tipo_valor": "nivel",
+   "ultimo": {
+    "fecha": "2026-11-30",
+    "valor": 246559.8015
+   },
+   "hace_un_anio": {
+    "fecha": "2025-11-30",
+    "valor": 286223.7995
+   },
+   "variacion_interanual": {
+    "absoluta": -39663.998,
+    "porcentual": -13.8577
+   },
+   "minimo_ventana": {
+    "fecha": "2026-11-30",
+    "valor": 246559.8015
+   },
+   "maximo_ventana": {
+    "fecha": "2022-06-30",
+    "valor": 374264.424
+   },
+   "serie": [
+    ["2021-12-31", 349784.4601],
+    ["2022-01-31", 348759.7836],
+    ["2022-02-28", 349241.9593],
+    ["2022-03-31", 359178.795],
+    ["2022-04-30", 360520.1626],
+    ["2022-05-31", 371296.9584],
+    ["2022-06-30", 374264.424],
+    ["2022-07-31", 362201.604],
+    ["2022-08-31", 349583.1323],
+    ["2022-09-30", 339301.7017],
+    ["2022-10-31", 334130.5217],
+    ["2022-11-30", 323751.4287],
+    ["2022-12-31", 322269.7977],
+    ["2023-01-31", 297751.4403],
+    ["2023-02-28", 300526.5263],
+    ["2023-03-31", 289689.7263],
+    ["2023-04-30", 292908.0398],
+    ["2023-05-31", 292771.9123],
+    ["2023-06-30", 295722.7721],
+    ["2023-07-31", 297212.6375],
+    ["2023-08-31", 294037.9572],
+    ["2023-09-30", 295659.0576],
+    ["2023-10-31", 294186.0237],
+    ["2023-11-30", 296900.1481],
+    ["2023-12-31", 292887.1119],
+    ["2024-01-31", 286987.1813],
+    ["2024-02-29", 286018.4096],
+    ["2024-03-31", 281052.2908],
+    ["2024-04-30", 282219.2438],
+    ["2024-05-31", 293789.7158],
+    ["2024-06-30", 294204.5748],
+    ["2024-07-31", 295239.4775],
+    ["2024-08-31", 292560.3524],
+    ["2024-09-30", 297412.5547],
+    ["2024-10-31", 294459.3923],
+    ["2024-11-30", 293379.3559],
+    ["2024-12-31", 293631.3034],
+    ["2025-01-31", 292823.7776],
+    ["2025-02-28", 293143.5678],
+    ["2025-03-31", 289604.3907],
+    ["2025-04-30", 292849.4251],
+    ["2025-05-31", 294688.0956],
+    ["2025-06-30", 294994.5615],
+    ["2025-07-31", 294592.5589],
+    ["2025-08-31", 294175.8164],
+    ["2025-09-30", 292390.5102],
+    ["2025-10-31", 290420.8536],
+    ["2025-11-30", 286223.7995],
+    ["2025-12-31", 288613.4828],
+    ["2026-01-31", 286202.0091],
+    ["2026-02-28", 269953.5743],
+    ["2026-03-31", 263781.7174],
+    ["2026-04-30", 257868.4812],
+    ["2026-05-31", 257402.6985],
+    ["2026-06-30", 254018.4636],
+    ["2026-07-31", 252343.5776],
+    ["2026-08-31", 249947.9259],
+    ["2026-09-30", 254284.8755],
+    ["2026-10-31", 252877.9131],
+    ["2026-11-30", 246559.8015]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_otra_persona_extranjera_millones_d",
@@ -15615,16 +15732,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 48347.8655
+    "fecha": "2026-11-30",
+    "valor": 47613.291
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 45998.9427
+    "fecha": "2025-11-30",
+    "valor": 45690.2227
    },
    "variacion_interanual": {
-    "absoluta": 2348.9228,
-    "porcentual": 5.1065
+    "absoluta": 1923.0683,
+    "porcentual": 4.2089
    },
    "minimo_ventana": {
     "fecha": "2023-01-31",
@@ -15693,15 +15810,14 @@
     ["2026-07-31", 45617.4342],
     ["2026-08-31", 45499.4085],
     ["2026-09-30", 46570.4462],
-    ["2026-10-31", 48347.8655]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 48347.8655],
+    ["2026-11-30", 47613.291]
+   ]
   },
   {
-   "id": "sugef_usd_persona_dolares_extranjero_residente_dimex_millone",
+   "id": "sugef_usd_persona_dolares_entidad_financiera_extranjera_mill",
    "hoja": "16_SUGEF_USD_persona",
-   "columna": "Dólares, Extranjero residente (DIMEX) (millones de colones)",
+   "columna": "Dólares, Entidad financiera extranjera (millones de colones)",
    "pilar": "credito",
    "fuente": "SUGEF",
    "codigo": "ReporteTipoMonedaCarteraPersona (+Hasta2023)",
@@ -15710,278 +15826,87 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 252877.9131
+    "fecha": "2026-11-30",
+    "valor": 22795.4862
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 290420.8536
+    "fecha": "2025-11-30",
+    "valor": 35.2786
    },
    "variacion_interanual": {
-    "absoluta": -37542.9405,
-    "porcentual": -12.9271
+    "absoluta": 22760.2076,
+    "porcentual": 64515.5456
    },
    "minimo_ventana": {
-    "fecha": "2026-08-31",
-    "valor": 249947.9259
+    "fecha": "2026-03-31",
+    "valor": 0.3787
    },
    "maximo_ventana": {
-    "fecha": "2022-06-30",
-    "valor": 374264.424
-   },
-   "serie": [
-    ["2021-12-31", 349784.4601],
-    ["2022-01-31", 348759.7836],
-    ["2022-02-28", 349241.9593],
-    ["2022-03-31", 359178.795],
-    ["2022-04-30", 360520.1626],
-    ["2022-05-31", 371296.9584],
-    ["2022-06-30", 374264.424],
-    ["2022-07-31", 362201.604],
-    ["2022-08-31", 349583.1323],
-    ["2022-09-30", 339301.7017],
-    ["2022-10-31", 334130.5217],
-    ["2022-11-30", 323751.4287],
-    ["2022-12-31", 322269.7977],
-    ["2023-01-31", 297751.4403],
-    ["2023-02-28", 300526.5263],
-    ["2023-03-31", 289689.7263],
-    ["2023-04-30", 292908.0398],
-    ["2023-05-31", 292771.9123],
-    ["2023-06-30", 295722.7721],
-    ["2023-07-31", 297212.6375],
-    ["2023-08-31", 294037.9572],
-    ["2023-09-30", 295659.0576],
-    ["2023-10-31", 294186.0237],
-    ["2023-11-30", 296900.1481],
-    ["2023-12-31", 292887.1119],
-    ["2024-01-31", 286987.1813],
-    ["2024-02-29", 286018.4096],
-    ["2024-03-31", 281052.2908],
-    ["2024-04-30", 282219.2438],
-    ["2024-05-31", 293789.7158],
-    ["2024-06-30", 294204.5748],
-    ["2024-07-31", 295239.4775],
-    ["2024-08-31", 292560.3524],
-    ["2024-09-30", 297412.5547],
-    ["2024-10-31", 294459.3923],
-    ["2024-11-30", 293379.3559],
-    ["2024-12-31", 293631.3034],
-    ["2025-01-31", 292823.7776],
-    ["2025-02-28", 293143.5678],
-    ["2025-03-31", 289604.3907],
-    ["2025-04-30", 292849.4251],
-    ["2025-05-31", 294688.0956],
-    ["2025-06-30", 294994.5615],
-    ["2025-07-31", 294592.5589],
-    ["2025-08-31", 294175.8164],
-    ["2025-09-30", 292390.5102],
-    ["2025-10-31", 290420.8536],
-    ["2025-11-30", 286223.7995],
-    ["2025-12-31", 288613.4828],
-    ["2026-01-31", 286192.7989],
-    ["2026-02-28", 269953.5743],
-    ["2026-03-31", 263781.7174],
-    ["2026-04-30", 257868.4812],
-    ["2026-05-31", 257402.6985],
-    ["2026-06-30", 254018.4636],
-    ["2026-07-31", 252343.5776],
-    ["2026-08-31", 249947.9259],
-    ["2026-09-30", 254284.8755],
-    ["2026-10-31", 252877.9131]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
-   "id": "sugef_usd_persona_dolares_fisica_nacional_millones_de_colone",
-   "hoja": "16_SUGEF_USD_persona",
-   "columna": "Dólares, Física nacional (millones de colones)",
-   "pilar": "credito",
-   "fuente": "SUGEF",
-   "codigo": "ReporteTipoMonedaCarteraPersona (+Hasta2023)",
-   "nombre_fuente": "Reporte tipo de moneda, cartera y persona",
-   "periodicidad": "Mensual",
-   "unidad": "millones de colones",
-   "tipo_valor": "nivel",
-   "ultimo": {
     "fecha": "2026-10-31",
-    "valor": 2651955.7166
-   },
-   "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2941870.6981
-   },
-   "variacion_interanual": {
-    "absoluta": -289914.9815,
-    "porcentual": -9.8548
-   },
-   "minimo_ventana": {
-    "fecha": "2026-08-31",
-    "valor": 2621713.6198
-   },
-   "maximo_ventana": {
-    "fecha": "2022-05-31",
-    "valor": 3469783.8495
+    "valor": 23243.8025
    },
    "serie": [
-    ["2021-12-31", 3342142.0542],
-    ["2022-01-31", 3327305.4854],
-    ["2022-02-28", 3312058.8348],
-    ["2022-03-31", 3392193.2785],
-    ["2022-04-30", 3394365.2523],
-    ["2022-05-31", 3469783.8495],
-    ["2022-06-30", 3454882.6075],
-    ["2022-07-31", 3355865.9723],
-    ["2022-08-31", 3231337.583],
-    ["2022-09-30", 3138312.8499],
-    ["2022-10-31", 3099002.1905],
-    ["2022-11-30", 3016961.753],
-    ["2022-12-31", 2995261.8142],
-    ["2023-01-31", 2773364.8972],
-    ["2023-02-28", 2802101.7845],
-    ["2023-03-31", 2714608.8741],
-    ["2023-04-30", 2751752.7104],
-    ["2023-05-31", 2742525.9657],
-    ["2023-06-30", 2769481.644],
-    ["2023-07-31", 2794797.6337],
-    ["2023-08-31", 2768399.245],
-    ["2023-09-30", 2817399.5353],
-    ["2023-10-31", 2817184.9083],
-    ["2023-11-30", 2842104.8722],
-    ["2023-12-31", 2807895.1525],
-    ["2024-01-31", 2789203.1759],
-    ["2024-02-29", 2773834.4551],
-    ["2024-03-31", 2737690.8903],
-    ["2024-04-30", 2754867.492],
-    ["2024-05-31", 2889512.4988],
-    ["2024-06-30", 2897829.7374],
-    ["2024-07-31", 2904173.8665],
-    ["2024-08-31", 2893364.8892],
-    ["2024-09-30", 2920240.8669],
-    ["2024-10-31", 2886802.4811],
-    ["2024-11-30", 2896197.0166],
-    ["2024-12-31", 2902824.0534],
-    ["2025-01-31", 2899812.7402],
-    ["2025-02-28", 2886558.38],
-    ["2025-03-31", 2867011.3506],
-    ["2025-04-30", 2908721.5533],
-    ["2025-05-31", 2925309.7668],
-    ["2025-06-30", 2923156.2356],
-    ["2025-07-31", 2937954.4076],
-    ["2025-08-31", 2944888.2451],
-    ["2025-09-30", 2943597.4434],
-    ["2025-10-31", 2941870.6981],
-    ["2025-11-30", 2919965.2259],
-    ["2025-12-31", 2935568.755],
-    ["2026-01-31", 2919147.6311],
-    ["2026-02-28", 2763628.4454],
-    ["2026-03-31", 2717647.7613],
-    ["2026-04-30", 2647475.1678],
-    ["2026-05-31", 2666376.4995],
-    ["2026-06-30", 2648964.397],
-    ["2026-07-31", 2634378.0065],
-    ["2026-08-31", 2621713.6198],
-    ["2026-09-30", 2660941.9457],
-    ["2026-10-31", 2651955.7166]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
-   "id": "sugef_usd_persona_dolares_empresa_nacional_millones_de_colon",
-   "hoja": "16_SUGEF_USD_persona",
-   "columna": "Dólares, Empresa nacional (millones de colones)",
-   "pilar": "credito",
-   "fuente": "SUGEF",
-   "codigo": "ReporteTipoMonedaCarteraPersona (+Hasta2023)",
-   "nombre_fuente": "Reporte tipo de moneda, cartera y persona",
-   "periodicidad": "Mensual",
-   "unidad": "millones de colones",
-   "tipo_valor": "nivel",
-   "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 5183554.1925
-   },
-   "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 5258360.0773
-   },
-   "variacion_interanual": {
-    "absoluta": -74805.8848,
-    "porcentual": -1.4226
-   },
-   "minimo_ventana": {
-    "fecha": "2023-03-31",
-    "valor": 4389621.1192
-   },
-   "maximo_ventana": {
-    "fecha": "2025-12-31",
-    "valor": 5288200.4075
-   },
-   "serie": [
-    ["2021-12-31", 4792125.7041],
-    ["2022-01-31", 4836796.0762],
-    ["2022-02-28", 4878624.3878],
-    ["2022-03-31", 4991002.5686],
-    ["2022-04-30", 5030821.2193],
-    ["2022-05-31", 5133604.3994],
-    ["2022-06-30", 5129851.7244],
-    ["2022-07-31", 5016987.4629],
-    ["2022-08-31", 4899416.7588],
-    ["2022-09-30", 4780328.1053],
-    ["2022-10-31", 4794087.7307],
-    ["2022-11-30", 4710467.5563],
-    ["2022-12-31", 4753714.5502],
-    ["2023-01-31", 4438255.7672],
-    ["2023-02-28", 4480727.3789],
-    ["2023-03-31", 4389621.1192],
-    ["2023-04-30", 4491735.6005],
-    ["2023-05-31", 4479890.9511],
-    ["2023-06-30", 4518442.8781],
-    ["2023-07-31", 4545649.738],
-    ["2023-08-31", 4478938.0832],
-    ["2023-09-30", 4577702.6383],
-    ["2023-10-31", 4557719.9998],
-    ["2023-11-30", 4578571.2329],
-    ["2023-12-31", 4586588.9306],
-    ["2024-01-31", 4640498.5192],
-    ["2024-02-29", 4610442.1845],
-    ["2024-03-31", 4552038.4047],
-    ["2024-04-30", 4658771.6491],
-    ["2024-05-31", 4891846.2482],
-    ["2024-06-30", 4899805.9399],
-    ["2024-07-31", 4954756.4607],
-    ["2024-08-31", 4948058.8507],
-    ["2024-09-30", 4957461.2905],
-    ["2024-10-31", 4865939.6894],
-    ["2024-11-30", 4857758.496],
-    ["2024-12-31", 4928202.3557],
-    ["2025-01-31", 4963228.1907],
-    ["2025-02-28", 5010679.6462],
-    ["2025-03-31", 4996513.1608],
-    ["2025-04-30", 5098384.3065],
-    ["2025-05-31", 5107424.1322],
-    ["2025-06-30", 5092506.1106],
-    ["2025-07-31", 5127347.7544],
-    ["2025-08-31", 5143449.5405],
-    ["2025-09-30", 5205832.4044],
-    ["2025-10-31", 5258360.0773],
-    ["2025-11-30", 5202988.525],
-    ["2025-12-31", 5288200.4075],
-    ["2026-01-31", 5284869.4376],
-    ["2026-02-28", 5032719.8895],
-    ["2026-03-31", 4985562.8677],
-    ["2026-04-30", 4933878.6932],
-    ["2026-05-31", 5031831.7651],
-    ["2026-06-30", 5083813.5381],
-    ["2026-07-31", 5069509.7811],
-    ["2026-08-31", 5093297.2154],
-    ["2026-09-30", 5163538.9408],
-    ["2026-10-31", 5183554.1925]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2021-12-31", 1178.4556],
+    ["2022-01-31", 1180.8407],
+    ["2022-02-28", 1170.4406],
+    ["2022-03-31", 1192.2516],
+    ["2022-04-30", 1181.3151],
+    ["2022-05-31", 1201.5878],
+    ["2022-06-30", 1191.119],
+    ["2022-07-31", 3002.5402],
+    ["2022-08-31", 1095.8644],
+    ["2022-09-30", 1050.9316],
+    ["2022-10-31", 1004.2228],
+    ["2022-11-30", 970.6409],
+    ["2022-12-31", 955.5319],
+    ["2023-01-31", 871.986],
+    ["2023-02-28", 876.4747],
+    ["2023-03-31", 836.5198],
+    ["2023-04-30", 856.8025],
+    ["2023-05-31", 860.877],
+    ["2023-06-30", 861.2151],
+    ["2023-07-31", 844.7568],
+    ["2023-08-31", 807.3765],
+    ["2023-09-30", 797.487],
+    ["2023-10-31", 776.3975],
+    ["2023-11-30", 771.85],
+    ["2023-12-31", 742.3394],
+    ["2024-01-31", 719.4494],
+    ["2024-02-29", 703.3418],
+    ["2024-03-31", 689.3797],
+    ["2024-04-30", 669.9623],
+    ["2024-05-31", 660.1918],
+    ["2024-06-30", 638.2269],
+    ["2024-07-31", 601.4323],
+    ["2024-08-31", 581.6],
+    ["2024-09-30", 569.1483],
+    ["2024-10-31", 547.7451],
+    ["2024-11-30", 598.0087],
+    ["2024-12-31", 602.6275],
+    ["2025-01-31", 715.2527],
+    ["2025-02-28", 741.2017],
+    ["2025-03-31", 757.1375],
+    ["2025-04-30", 751.9055],
+    ["2025-05-31", 765.0272],
+    ["2025-06-30", 732.1975],
+    ["2025-07-31", 300.6853],
+    ["2025-08-31", 301.1584],
+    ["2025-09-30", 0.7454],
+    ["2025-10-31", 2.0036],
+    ["2025-11-30", 35.2786],
+    ["2025-12-31", 30.7316],
+    ["2026-01-31", 57.5341],
+    ["2026-02-28", 31.7957],
+    ["2026-03-31", 0.3787],
+    ["2026-04-30", 339.5421],
+    ["2026-05-31", 290.4157],
+    ["2026-06-30", 23010.9543],
+    ["2026-07-31", 22816.7199],
+    ["2026-08-31", 22803.0848],
+    ["2026-09-30", 23058.3738],
+    ["2026-10-31", 23243.8025],
+    ["2026-11-30", 22795.4862]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_fideicomisos_millones_de_colones",
@@ -15995,15 +15920,15 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
+    "fecha": "2026-11-30",
     "valor": 0.0
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 1684.8296
+    "fecha": "2025-11-30",
+    "valor": 1657.9426
    },
    "variacion_interanual": {
-    "absoluta": -1684.8296,
+    "absoluta": -1657.9426,
     "porcentual": -100.0
    },
    "minimo_ventana": {
@@ -16073,10 +15998,9 @@
     ["2026-07-31", 0.0],
     ["2026-08-31", 0.0],
     ["2026-09-30", 0.0],
-    ["2026-10-31", 0.0]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 0.0],
+    ["2026-11-30", 0.0]
+   ]
   },
   {
    "id": "sugef_usd_persona_dolares_empresa_extranjera_no_financiera_m",
@@ -16090,16 +16014,16 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 83130.0687
+    "fecha": "2026-11-30",
+    "valor": 94698.3684
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 99545.9872
+    "fecha": "2025-11-30",
+    "valor": 83269.6951
    },
    "variacion_interanual": {
-    "absoluta": -16415.9185,
-    "porcentual": -16.4908
+    "absoluta": 11428.6733,
+    "porcentual": 13.7249
    },
    "minimo_ventana": {
     "fecha": "2026-08-31",
@@ -16168,15 +16092,14 @@
     ["2026-07-31", 82202.1137],
     ["2026-08-31", 74923.8284],
     ["2026-09-30", 92891.9134],
-    ["2026-10-31", 83130.0687]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 83130.0687],
+    ["2026-11-30", 94698.3684]
+   ]
   },
   {
-   "id": "sugef_usd_persona_dolares_entidad_financiera_extranjera_mill",
+   "id": "sugef_usd_persona_dolares_empresa_nacional_millones_de_colon",
    "hoja": "16_SUGEF_USD_persona",
-   "columna": "Dólares, Entidad financiera extranjera (millones de colones)",
+   "columna": "Dólares, Empresa nacional (millones de colones)",
    "pilar": "credito",
    "fuente": "SUGEF",
    "codigo": "ReporteTipoMonedaCarteraPersona (+Hasta2023)",
@@ -16185,88 +16108,87 @@
    "unidad": "millones de colones",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 23243.8025
+    "fecha": "2026-11-30",
+    "valor": 5181100.3247
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 2.0036
+    "fecha": "2025-11-30",
+    "valor": 5202988.525
    },
    "variacion_interanual": {
-    "absoluta": 23241.7989,
-    "porcentual": 1160019.253
+    "absoluta": -21888.2003,
+    "porcentual": -0.4207
    },
    "minimo_ventana": {
-    "fecha": "2026-03-31",
-    "valor": 0.3787
+    "fecha": "2023-03-31",
+    "valor": 4389621.1192
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 23243.8025
+    "fecha": "2025-12-31",
+    "valor": 5288200.4075
    },
    "serie": [
-    ["2021-12-31", 1178.4556],
-    ["2022-01-31", 1180.8407],
-    ["2022-02-28", 1170.4406],
-    ["2022-03-31", 1192.2516],
-    ["2022-04-30", 1181.3151],
-    ["2022-05-31", 1201.5878],
-    ["2022-06-30", 1191.119],
-    ["2022-07-31", 3002.5402],
-    ["2022-08-31", 1095.8644],
-    ["2022-09-30", 1050.9316],
-    ["2022-10-31", 1004.2228],
-    ["2022-11-30", 970.6409],
-    ["2022-12-31", 955.5319],
-    ["2023-01-31", 871.986],
-    ["2023-02-28", 876.4747],
-    ["2023-03-31", 836.5198],
-    ["2023-04-30", 856.8025],
-    ["2023-05-31", 860.877],
-    ["2023-06-30", 861.2151],
-    ["2023-07-31", 844.7568],
-    ["2023-08-31", 807.3765],
-    ["2023-09-30", 797.487],
-    ["2023-10-31", 776.3975],
-    ["2023-11-30", 771.85],
-    ["2023-12-31", 742.3394],
-    ["2024-01-31", 719.4494],
-    ["2024-02-29", 703.3418],
-    ["2024-03-31", 689.3797],
-    ["2024-04-30", 669.9623],
-    ["2024-05-31", 660.1918],
-    ["2024-06-30", 638.2269],
-    ["2024-07-31", 601.4323],
-    ["2024-08-31", 581.6],
-    ["2024-09-30", 569.1483],
-    ["2024-10-31", 547.7451],
-    ["2024-11-30", 598.0087],
-    ["2024-12-31", 602.6275],
-    ["2025-01-31", 715.2527],
-    ["2025-02-28", 741.2017],
-    ["2025-03-31", 757.1375],
-    ["2025-04-30", 751.9055],
-    ["2025-05-31", 765.0272],
-    ["2025-06-30", 732.1975],
-    ["2025-07-31", 300.6853],
-    ["2025-08-31", 301.1584],
-    ["2025-09-30", 0.7454],
-    ["2025-10-31", 2.0036],
-    ["2025-11-30", 35.2786],
-    ["2025-12-31", 30.7316],
-    ["2026-01-31", 57.5341],
-    ["2026-02-28", 31.7957],
-    ["2026-03-31", 0.3787],
-    ["2026-04-30", 339.5421],
-    ["2026-05-31", 290.4157],
-    ["2026-06-30", 23010.9543],
-    ["2026-07-31", 22816.7199],
-    ["2026-08-31", 22803.0848],
-    ["2026-09-30", 23058.3738],
-    ["2026-10-31", 23243.8025]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2021-12-31", 4792125.7041],
+    ["2022-01-31", 4836796.0762],
+    ["2022-02-28", 4878624.3878],
+    ["2022-03-31", 4991002.5686],
+    ["2022-04-30", 5030821.2193],
+    ["2022-05-31", 5133604.3994],
+    ["2022-06-30", 5129851.7244],
+    ["2022-07-31", 5016987.4629],
+    ["2022-08-31", 4899416.7588],
+    ["2022-09-30", 4780328.1053],
+    ["2022-10-31", 4794087.7307],
+    ["2022-11-30", 4710467.5563],
+    ["2022-12-31", 4753714.5502],
+    ["2023-01-31", 4438255.7672],
+    ["2023-02-28", 4480727.3789],
+    ["2023-03-31", 4389621.1192],
+    ["2023-04-30", 4491735.6005],
+    ["2023-05-31", 4479890.9511],
+    ["2023-06-30", 4518442.8781],
+    ["2023-07-31", 4545649.738],
+    ["2023-08-31", 4478938.0832],
+    ["2023-09-30", 4577702.6383],
+    ["2023-10-31", 4557719.9998],
+    ["2023-11-30", 4578571.2329],
+    ["2023-12-31", 4586588.9306],
+    ["2024-01-31", 4640498.5192],
+    ["2024-02-29", 4610442.1845],
+    ["2024-03-31", 4552038.4047],
+    ["2024-04-30", 4658771.6491],
+    ["2024-05-31", 4891846.2482],
+    ["2024-06-30", 4899805.9399],
+    ["2024-07-31", 4954756.4607],
+    ["2024-08-31", 4948058.8507],
+    ["2024-09-30", 4957461.2905],
+    ["2024-10-31", 4865939.6894],
+    ["2024-11-30", 4857758.496],
+    ["2024-12-31", 4928202.3557],
+    ["2025-01-31", 4963228.1907],
+    ["2025-02-28", 5010679.6462],
+    ["2025-03-31", 4996513.1608],
+    ["2025-04-30", 5098384.3065],
+    ["2025-05-31", 5107424.1322],
+    ["2025-06-30", 5092506.1106],
+    ["2025-07-31", 5127347.7544],
+    ["2025-08-31", 5143449.5405],
+    ["2025-09-30", 5205832.4044],
+    ["2025-10-31", 5258360.0773],
+    ["2025-11-30", 5202988.525],
+    ["2025-12-31", 5288200.4075],
+    ["2026-01-31", 5284869.4376],
+    ["2026-02-28", 5032719.8895],
+    ["2026-03-31", 4985562.8677],
+    ["2026-04-30", 4933878.6932],
+    ["2026-05-31", 5031831.7651],
+    ["2026-06-30", 5083813.5381],
+    ["2026-07-31", 5069509.7811],
+    ["2026-08-31", 5093297.2154],
+    ["2026-09-30", 5163538.9408],
+    ["2026-10-31", 5183554.1925],
+    ["2026-11-30", 5181100.3247]
+   ]
   },
   {
    "id": "sugef_usd_persona_tipo_de_cambio_venta_318_fin_de_mes",
@@ -16280,20 +16202,20 @@
    "unidad": "Colones por USD",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 456.04
+    "fecha": "2026-11-30",
+    "valor": 447.41
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 504.44
+    "fecha": "2025-11-30",
+    "valor": 496.39
    },
    "variacion_interanual": {
-    "absoluta": -48.4,
-    "porcentual": -9.5948
+    "absoluta": -48.98,
+    "porcentual": -9.8672
    },
    "minimo_ventana": {
-    "fecha": "2026-08-31",
-    "valor": 452.93
+    "fecha": "2026-11-30",
+    "valor": 447.41
    },
    "maximo_ventana": {
     "fecha": "2022-06-30",
@@ -16358,10 +16280,9 @@
     ["2026-07-31", 454.44],
     ["2026-08-31", 452.93],
     ["2026-09-30", 458.43],
-    ["2026-10-31", 456.04]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+    ["2026-10-31", 456.04],
+    ["2026-11-30", 447.41]
+   ]
   },
   {
    "id": "sugef_no_generadores_vivienda_residencial_personas_fisicas_n",
@@ -16411,9 +16332,7 @@
     ["2026-03-31", 3656.1051],
     ["2026-06-30", 3625.2749],
     ["2026-09-30", 3627.8037]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_total_millones_de_us",
@@ -16463,9 +16382,7 @@
     ["2026-03-31", 10583.3877],
     ["2026-06-30", 10906.5103],
     ["2026-09-30", 10971.261]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_generadores_usd_total_millones_de_usd",
@@ -16515,9 +16432,7 @@
     ["2026-03-31", 5968.8772],
     ["2026-06-30", 6089.677],
     ["2026-09-30", 6202.4068]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_cartera_usd_total_millones_de_usd",
@@ -16567,9 +16482,7 @@
     ["2026-03-31", 16552.2649],
     ["2026-06-30", 16996.1872],
     ["2026-09-30", 17173.6678]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_pct_de_la_cartera_usd",
@@ -16619,9 +16532,7 @@
     ["2026-03-31", 63.9392],
     ["2026-06-30", 64.1703],
     ["2026-09-30", 63.8842]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_personas_fisicas_mil",
@@ -16671,9 +16582,7 @@
     ["2026-03-31", 5873.8242],
     ["2026-06-30", 5852.3118],
     ["2026-09-30", 5868.3118]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_personas_juridicas_m",
@@ -16723,9 +16632,7 @@
     ["2026-03-31", 4709.5635],
     ["2026-06-30", 5054.1985],
     ["2026-09-30", 5102.9493]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_consumo_millones_de",
@@ -16775,9 +16682,7 @@
     ["2026-03-31", 301.0906],
     ["2026-06-30", 304.4604],
     ["2026-09-30", 301.7348]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_tarjeta_de_credito_m",
@@ -16827,9 +16732,7 @@
     ["2026-03-31", 540.0576],
     ["2026-06-30", 539.4452],
     ["2026-09-30", 555.0231]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_vehiculos_millones_d",
@@ -16879,9 +16782,7 @@
     ["2026-03-31", 1278.3577],
     ["2026-06-30", 1287.4592],
     ["2026-09-30", 1295.9455]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_vivienda_residencial",
@@ -16931,9 +16832,7 @@
     ["2026-03-31", 3663.1543],
     ["2026-06-30", 3632.5483],
     ["2026-09-30", 3634.9958]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_micro_y_pequena_empr",
@@ -16983,9 +16882,7 @@
     ["2026-03-31", 496.0611],
     ["2026-06-30", 497.1946],
     ["2026-09-30", 471.8694]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_mediana_empresa_mill",
@@ -17035,9 +16932,7 @@
     ["2026-03-31", 1173.1047],
     ["2026-06-30", 1284.5895],
     ["2026-09-30", 1382.5003]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_gran_empresa_millone",
@@ -17087,9 +16982,7 @@
     ["2026-03-31", 2939.9576],
     ["2026-06-30", 3184.0689],
     ["2026-09-30", 3144.4283]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_gobierno_central_mil",
@@ -17139,9 +17032,7 @@
     ["2026-03-31", 191.6041],
     ["2026-06-30", 176.7442],
     ["2026-09-30", 184.7638]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_art_167_ley_7052_mil",
@@ -17191,9 +17082,7 @@
     ["2026-03-31", 0.0],
     ["2026-06-30", 0.0],
     ["2026-09-30", 0.0]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_grupo_vivienda_fisica_millones_de_usd",
@@ -17243,9 +17132,7 @@
     ["2026-03-31", 3656.1051],
     ["2026-06-30", 3625.2749],
     ["2026-09-30", 3627.8037]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_grupo_gran_y_mediana_empresa_juridica_m",
@@ -17295,9 +17182,7 @@
     ["2026-03-31", 4082.5021],
     ["2026-06-30", 4438.641],
     ["2026-09-30", 4496.7652]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_grupo_vehiculos_y_tarjetas_fisica_millo",
@@ -17347,9 +17232,7 @@
     ["2026-03-31", 1814.6927],
     ["2026-06-30", 1823.1461],
     ["2026-09-30", 1838.5729]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_grupo_micro_y_pequena_empresa_millones",
@@ -17399,9 +17282,7 @@
     ["2026-03-31", 496.0611],
     ["2026-06-30", 497.1946],
     ["2026-09-30", 471.8694]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_grupo_resto_millones_de_usd",
@@ -17451,9 +17332,7 @@
     ["2026-03-31", 1030.0878],
     ["2026-06-30", 1019.4483],
     ["2026-09-30", 1008.1192]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_grupo_resto_sin_micro_y_pequena_millone",
@@ -17503,9 +17382,7 @@
     ["2026-03-31", 534.0267],
     ["2026-06-30", 522.2537],
     ["2026-09-30", 536.2498]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_indice_dic_2022_100_vivienda_fisica",
@@ -17555,9 +17432,7 @@
     ["2026-03-31", 103.2409],
     ["2026-06-30", 102.3703],
     ["2026-09-30", 102.4417]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_indice_dic_2022_100_gran_y_mediana_empr",
@@ -17607,9 +17482,7 @@
     ["2026-03-31", 146.7472],
     ["2026-06-30", 159.5488],
     ["2026-09-30", 161.6381]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_indice_dic_2022_100_vehiculos_y_tarjeta",
@@ -17659,9 +17532,7 @@
     ["2026-03-31", 181.6423],
     ["2026-06-30", 182.4884],
     ["2026-09-30", 184.0326]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_indice_dic_2022_100_micro_y_pequena_emp",
@@ -17711,9 +17582,7 @@
     ["2026-03-31", 105.9092],
     ["2026-06-30", 106.1512],
     ["2026-09-30", 100.7442]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_indice_dic_2022_100_resto",
@@ -17763,9 +17632,7 @@
     ["2026-03-31", 133.2726],
     ["2026-06-30", 131.896],
     ["2026-09-30", 130.4303]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_no_generadores_usd_total_millones_de_co",
@@ -17815,9 +17682,7 @@
     ["2026-03-31", 4951437.9405],
     ["2026-06-30", 4986129.2937],
     ["2026-09-30", 5029555.1863]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "sugef_no_generadores_tipo_de_cambio_venta_318_cierre_del_tri",
@@ -17867,9 +17732,7 @@
     ["2026-03-31", 467.85],
     ["2026-06-30", 457.17],
     ["2026-09-30", 458.43]
-   ],
-   "conservada_desde": "2026-12-07",
-   "nota_conservacion": "No se pudo actualizar en esta corrida; datos de la corrida del 2026-12-07. no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
+   ]
   },
   {
    "id": "inec_empleo_tasa_de_desempleo_pct",
@@ -26853,24 +26716,24 @@
    "unidad": "Dólar EEUU",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 148.6462
+    "fecha": "2026-11-30",
+    "valor": 184.1251
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 121.2513
+    "fecha": "2025-11-30",
+    "valor": 133.5318
    },
    "variacion_interanual": {
-    "absoluta": 27.3949,
-    "porcentual": 22.5935
+    "absoluta": 50.5933,
+    "porcentual": 37.8886
    },
    "minimo_ventana": {
     "fecha": "2020-07-31",
     "valor": 20.3051
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 148.6462
+    "fecha": "2026-11-30",
+    "valor": 184.1251
    },
    "serie": [
     ["2016-12-31", null],
@@ -26991,7 +26854,8 @@
     ["2026-07-31", 103.416],
     ["2026-08-31", 98.6379],
     ["2026-09-30", 75.2292],
-    ["2026-10-31", 148.6462]
+    ["2026-10-31", 148.6382],
+    ["2026-11-30", 184.1251]
    ]
   },
   {
@@ -27006,24 +26870,24 @@
    "unidad": "Dólar EEUU",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 148.644
+    "fecha": "2026-11-30",
+    "valor": 184.1231
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 121.2513
+    "fecha": "2025-11-30",
+    "valor": 133.5318
    },
    "variacion_interanual": {
-    "absoluta": 27.3928,
-    "porcentual": 22.5917
+    "absoluta": 50.5914,
+    "porcentual": 37.8871
    },
    "minimo_ventana": {
     "fecha": "2020-07-31",
     "valor": 20.3051
    },
    "maximo_ventana": {
-    "fecha": "2026-10-31",
-    "valor": 148.644
+    "fecha": "2026-11-30",
+    "valor": 184.1231
    },
    "serie": [
     ["2016-12-31", null],
@@ -27144,7 +27008,8 @@
     ["2026-07-31", 103.416],
     ["2026-08-31", 98.634],
     ["2026-09-30", 75.2292],
-    ["2026-10-31", 148.644]
+    ["2026-10-31", 148.636],
+    ["2026-11-30", 184.1231]
    ]
   },
   {
@@ -27159,15 +27024,15 @@
    "unidad": "Dólar EEUU",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 0.0022
+    "fecha": "2026-11-30",
+    "valor": 0.0019
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
+    "fecha": "2025-11-30",
     "valor": 0.0
    },
    "variacion_interanual": {
-    "absoluta": 0.0022,
+    "absoluta": 0.0019,
     "porcentual": null
    },
    "minimo_ventana": {
@@ -27297,7 +27162,8 @@
     ["2026-07-31", 0.0],
     ["2026-08-31", 0.0039],
     ["2026-09-30", 0.0],
-    ["2026-10-31", 0.0022]
+    ["2026-10-31", 0.0022],
+    ["2026-11-30", 0.0019]
    ]
   },
   {
@@ -27312,16 +27178,16 @@
    "unidad": "Dólar EEUU",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 52.2387
+    "fecha": "2026-11-30",
+    "valor": 53.0131
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 52.1666
+    "fecha": "2025-11-30",
+    "valor": 43.1763
    },
    "variacion_interanual": {
-    "absoluta": 0.0721,
-    "porcentual": 0.1383
+    "absoluta": 9.8368,
+    "porcentual": 22.7828
    },
    "minimo_ventana": {
     "fecha": "2020-08-31",
@@ -27450,7 +27316,8 @@
     ["2026-07-31", 45.447],
     ["2026-08-31", 48.385],
     ["2026-09-30", 43.6519],
-    ["2026-10-31", 52.2387]
+    ["2026-10-31", 52.2387],
+    ["2026-11-30", 53.0131]
    ]
   },
   {
@@ -27465,16 +27332,16 @@
    "unidad": "Millones de usd",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 1286.4777
+    "fecha": "2026-11-30",
+    "valor": 1337.063
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 1295.1104
+    "fecha": "2025-11-30",
+    "valor": 1300.9321
    },
    "variacion_interanual": {
-    "absoluta": -8.6327,
-    "porcentual": -0.6666
+    "absoluta": 36.131,
+    "porcentual": 2.7773
    },
    "minimo_ventana": {
     "fecha": "2021-03-31",
@@ -27603,7 +27470,8 @@
     ["2026-07-31", 1252.9164],
     ["2026-08-31", 1274.4672],
     ["2026-09-30", 1259.0828],
-    ["2026-10-31", 1286.4777]
+    ["2026-10-31", 1286.4697],
+    ["2026-11-30", 1337.063]
    ]
   },
   {
@@ -27618,16 +27486,16 @@
    "unidad": "Dólar EEUU",
    "tipo_valor": "nivel",
    "ultimo": {
-    "fecha": "2026-10-31",
-    "valor": 1056.1657
+    "fecha": "2026-11-30",
+    "valor": 1240.2828
    },
    "hace_un_anio": {
-    "fecha": "2025-10-31",
-    "valor": 1058.8194
+    "fecha": "2025-11-30",
+    "valor": 1192.3512
    },
    "variacion_interanual": {
-    "absoluta": -2.6537,
-    "porcentual": -0.2506
+    "absoluta": 47.9316,
+    "porcentual": 4.0199
    },
    "minimo_ventana": {
     "fecha": "2021-01-31",
@@ -27756,7 +27624,8 @@
     ["2026-07-31", 733.6525],
     ["2026-08-31", 832.2904],
     ["2026-09-30", 907.5196],
-    ["2026-10-31", 1056.1657]
+    ["2026-10-31", 1056.1577],
+    ["2026-11-30", 1240.2828]
    ]
   },
   {
@@ -58458,49 +58327,19 @@
  ],
  "avisos": [
   {
-   "nivel": "fallo",
-   "hoja": "",
-   "mensaje": "no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
-   "nivel": "conservada",
-   "hoja": "13_SUGEF_mora90",
-   "mensaje": "toda la hoja (13 series) copiada de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-12-07. Motivo: no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
-   "nivel": "conservada",
-   "hoja": "14_SUGEF_actividad",
-   "mensaje": "toda la hoja (24 series) copiada de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-12-07. Motivo: no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
-   "nivel": "conservada",
-   "hoja": "15_SUGEF_actividad_USD",
-   "mensaje": "toda la hoja (24 series) copiada de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-12-07. Motivo: no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
-   "nivel": "conservada",
-   "hoja": "16_SUGEF_USD_persona",
-   "mensaje": "toda la hoja (16 series) copiada de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-12-07. Motivo: no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
-   "nivel": "conservada",
-   "hoja": "17_SUGEF_no_generadores",
-   "mensaje": "toda la hoja (29 series) copiada de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-12-07. Motivo: no se pudieron agregar las hojas 13 a 17 de la SUGEF (RuntimeError: La API de SUGEF devolvió un error en ReporteCrediticioHasta2023/MAPI/ReporteActividadEconomicaDiasAtrasoHasta2023: Ha ocurrido un error en la ejecución de la operación., en fetch_sugef.py:307 (post_reporte))"
-  },
-  {
    "nivel": "conservada",
    "hoja": "24_OIJ_homicidios",
-   "mensaje": "168 columnas copiadas de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-11-16; lleva 29 días sin actualizarse. Motivo: esta corrida no la generó y ninguna fuente dejó un aviso que la explique (motivo anotado en la corrida anterior)"
+   "mensaje": "168 columnas copiadas de datos_cr_2026-12-15.xlsx, datos de la corrida del 2026-11-16; lleva 35 días sin actualizarse. Motivo: esta corrida no la generó y ninguna fuente dejó un aviso que la explique (motivo anotado en la corrida anterior)"
   },
   {
    "nivel": "conservada",
    "hoja": "31_Delitos",
-   "mensaje": "102 columnas copiadas de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-11-16; lleva 29 días sin actualizarse. Motivo: ni Datos Abiertos del OIJ ni fuentes/oij_delitos.csv traen datos; la hoja 31 va sin las denuncias del OIJ por tipo (ver README)"
+   "mensaje": "102 columnas copiadas de datos_cr_2026-12-15.xlsx, datos de la corrida del 2026-11-16; lleva 35 días sin actualizarse. Motivo: ni Datos Abiertos del OIJ ni fuentes/oij_delitos.csv traen datos; la hoja 31 va sin las denuncias del OIJ por tipo (ver README)"
   },
   {
    "nivel": "conservada",
    "hoja": "29_INEC_pobreza",
-   "mensaje": "toda la hoja (7 series) copiada de datos_cr_2026-12-07.xlsx, datos de la corrida del 2026-11-09; lleva 36 días sin actualizarse. Motivo: no se pudo armar la hoja 29_INEC_pobreza (StopIteration: )"
+   "mensaje": "toda la hoja (7 series) copiada de datos_cr_2026-12-15.xlsx, datos de la corrida del 2026-11-09; lleva 42 días sin actualizarse. Motivo: no se pudo armar la hoja 29_INEC_pobreza (StopIteration: )"
   },
   {
    "nivel": "consola",
